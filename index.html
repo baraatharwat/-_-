@@ -1,0 +1,2183 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>الغراس - حلقات تحفيظ القرآن الكريم</title>
+<meta name="description" content="الغراس: حلقات لتحفيظ القرآن الكريم وتعليم اللغة العربية والدروس التربوية في السالمية وحولي بدولة الكويت. سجّل طالبًا جديدًا أو جدّد اشتراكك الشهري أو قدّم للعمل معلمًا.">
+<meta name="keywords" content="الغراس, حلقات تحفيظ القرآن الكريم, تحفيظ القرآن, الكويت, السالمية, حولي, حلقة الكتاب, الحلقة النموذجية, حلقة الحفظة">
+<meta name="robots" content="index, follow">
+<meta name="theme-color" content="#0A4A39">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="الغراس">
+<meta property="og:locale" content="ar_AR">
+<meta property="og:title" content="الغراس - حلقات تحفيظ القرآن الكريم">
+<meta property="og:description" content="حلقات لتحفيظ القرآن الكريم وتعليم اللغة العربية والدروس التربوية في السالمية وحولي. سجّل الآن أو تواصل معنا على 0096597307788.">
+<meta name="twitter:card" content="summary">
+<meta name="twitter:title" content="الغراس - حلقات تحفيظ القرآن الكريم">
+<meta name="twitter:description" content="حلقات لتحفيظ القرآن الكريم وتعليم اللغة العربية والدروس التربوية في السالمية وحولي.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Reem+Kufi:wght@500;600;700&family=Tajawal:wght@400;500;700;800&display=swap">
+<script src="https://cdn.tailwindcss.com/3.4.17"></script>
+<script>
+  tailwind.config = {
+    theme: { extend: {
+      colors: {
+        em9: '#0A4A39', em8: '#10614A', em7: '#177A5C', em1: '#E3F0EA',
+        char: '#161C1A', char2: '#232B28',
+        gold: '#C6A055', gold1: '#F3E8C8', goldd: '#8A6A22',
+        fog: '#F1F4F2', paper: '#FFFFFF', line: '#DCE3DF',
+        ink: '#121816', mute: '#54615B', danger: '#A33A2B', dangerbg: '#F7E1DC'
+      },
+      fontFamily: { brand: ['"Reem Kufi"', 'Tajawal', 'sans-serif'], body: ['Tajawal', 'Cairo', 'sans-serif'] }
+    } }
+  };
+</script>
+<style>
+  /* Layout: patterned emerald header bar; home = hero that the two portal cards overlap, program teasers, shift tables, charcoal contact band; inner pages = white cards on a fog ground; student flow = tabs (programs / new / renew / payment info) with a two-step register-then-pay flow; admin = tab strip, stat tiles, record cards with payment blocks. Floating WhatsApp button fixed bottom-right on every screen. Palette: emerald, charcoal, gold, fog. Type: Reem Kufi (brand/headings) + Tajawal (text). Single deliberate light look. */
+  :root {
+    --fog: #F1F4F2; --ink: #121816; --gold: #C6A055; --em: #0A4A39; --char: #161C1A;
+    color-scheme: light;
+  }
+  body {
+    background: var(--fog); color: var(--ink);
+    font-family: 'Tajawal', 'Cairo', system-ui, sans-serif; font-size: 16px; line-height: 1.65;
+    padding-left: max(16px, env(safe-area-inset-left, 0px));
+    padding-right: max(16px, env(safe-area-inset-right, 0px));
+    padding-block: 0;
+  }
+  .geo {
+    background-color: #0A4A39;
+    background-image:
+      url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='72' height='72' viewBox='0 0 72 72'%3E%3Cg fill='none' stroke='%23C6A055' stroke-opacity='.2' stroke-width='1'%3E%3Cpath d='M36 6l8.8 20.4L66 36l-21.2 9.6L36 66l-8.8-20.4L6 36l21.2-9.6z'/%3E%3Ccircle cx='36' cy='36' r='6'/%3E%3C/g%3E%3C/svg%3E"),
+      linear-gradient(155deg, #0E5A45 0%, #0A4A39 45%, #161C1A 100%);
+    background-size: 72px 72px, 100% 100%;
+  }
+  .geo-char {
+    background-color: #161C1A;
+    background-image:
+      url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='72' height='72' viewBox='0 0 72 72'%3E%3Cg fill='none' stroke='%23C6A055' stroke-opacity='.14' stroke-width='1'%3E%3Cpath d='M36 6l8.8 20.4L66 36l-21.2 9.6L36 66l-8.8-20.4L6 36l21.2-9.6z'/%3E%3Ccircle cx='36' cy='36' r='6'/%3E%3C/g%3E%3C/svg%3E"),
+      linear-gradient(155deg, #232B28 0%, #161C1A 100%);
+    background-size: 72px 72px, 100% 100%;
+  }
+  :focus-visible { outline: 3px solid #C6A055; outline-offset: 2px; }
+  .noscroll { scrollbar-width: none; }
+  .noscroll::-webkit-scrollbar { display: none; }
+  @keyframes rise { from { opacity: 0; transform: translateY(10px) } to { opacity: 1; transform: none } }
+  .rise { animation: rise .4s ease both; }
+  @media (prefers-reduced-motion: reduce) { .rise { animation: none } * { transition: none !important } }
+</style>
+
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns=%27http://www.w3.org/2000/svg%27 viewBox=%270 0 32 32%27%3E%3Crect width=%2732%27 height=%2732%27 rx=%277%27 fill=%27%230A4A39%27/%3E%3Cpath d=%27M16 27V15%27 stroke=%27%23F3E8C8%27 stroke-width=%272.4%27 stroke-linecap=%27round%27/%3E%3Cpath d=%27M16 16C16 9 11 6 5 6c0 7 4 10 11 10Z%27 fill=%27%23C6A055%27/%3E%3Cpath d=%27M16 13c0-5 3.5-8 9-8 0 5-3 8-9 8Z%27 fill=%27%23F3E8C8%27/%3E%3C/svg%3E">
+<!-- بعد النشر: أضف الرابط الفعلي لموقعك هنا ثم أزل علامات التعليق -->
+<!-- <link rel="canonical" href="https://YOUR-SITE-URL/"> -->
+<!-- <meta property="og:url" content="https://YOUR-SITE-URL/"> -->
+<script type="application/ld+json">
+{"@context":"https://schema.org","@type":"EducationalOrganization","name":"الغراس","description":"حلقات لتحفيظ القرآن الكريم وتعليم اللغة العربية والدروس التربوية في السالمية وحولي بدولة الكويت.","telephone":"+96597307788","address":{"@type":"PostalAddress","addressCountry":"KW","addressLocality":"السالمية","streetAddress":"شارع البحرين - عمارة أمينة تاور - الدور الأول"}}
+</script>
+</head>
+<body>
+<div id="root">
+  <main style="font-family:Tajawal,system-ui,sans-serif;max-width:720px;margin:0 auto;padding:32px 16px;line-height:1.8">
+    <h1>الغراس - حلقات تحفيظ القرآن الكريم</h1>
+    <p>حلقات لتحفيظ القرآن الكريم وتعليم اللغة العربية والدروس التربوية في السالمية وحولي بدولة الكويت.</p>
+    <h2>الحلقات</h2>
+    <ul><li>حلقة الكتاب</li><li>الحلقة النموذجية</li><li>حلقة الحفظة</li></ul>
+    <h2>مقار الحلقات</h2>
+    <ul>
+      <li>مسجد حزام الأذينة: السالمية - قطعة 6</li>
+      <li>مسجد عبد الله الزير: السالمية - قطعة 3</li>
+      <li>مسجد عروة بن الزبير: حولي</li>
+      <li>مسجد أبو سفيان بن الحارث: السالمية - قطعة 3</li>
+      <li>مسجد اليوسفي: السالمية</li>
+    </ul>
+    <p>للتواصل: <span dir="ltr">0096597307788</span></p>
+    <p>المقر: السالمية - شارع البحرين - عمارة أمينة تاور - الدور الأول</p>
+    <p>جارٍ تحميل الموقع…</p>
+  </main>
+</div>
+
+<script src="https://cdnjs.cloudflare.com/ajax/libs/react/18.3.1/umd/react.production.min.js"></script>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/react-dom/18.3.1/umd/react-dom.production.min.js"></script>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/babel-standalone/7.24.7/babel.min.js"></script>
+<script>
+  document.documentElement.setAttribute('dir', 'rtl');
+  document.documentElement.setAttribute('lang', 'ar');
+</script>
+<script type="text/babel">
+const { useState, useEffect, useRef } = React;
+
+/* =====================================================================
+   الثوابت والبيانات الرسمية
+   ===================================================================== */
+const ADMIN_PIN = '2547';
+const STORE_KEY = 'algharas_v8';
+const CENTER_PHONE = '0096597307788';
+const CENTER_TEL = 'tel:+96597307788';
+const WA_URL = 'https://wa.me/96597307788';
+const PHONE_PREFIX = '00965';
+const ADDRESS = 'السالمية - شارع البحرين - عمارة أمينة تاور - الدور الأول';
+
+const MOSQUES = [
+  { id: 'hazzam', name: 'مسجد حزام الأذينة', area: 'السالمية - قطعة 6' },
+  { id: 'zayer', name: 'مسجد عبد الله الزير', area: 'السالمية - قطعة 3' },
+  { id: 'urwa', name: 'مسجد عروة بن الزبير', area: 'حولي' },
+  { id: 'abusufyan', name: 'مسجد أبو سفيان بن الحارث', area: 'السالمية - قطعة 3' },
+  { id: 'yousefi', name: 'مسجد اليوسفي', area: 'السالمية' },
+];
+
+/* بيانات الدفع: عدّل القيم أدناه لتظهر للزوار في خطوة دفع الرسوم.
+   القيمة الفارغة لا تُعرض، وتظهر بدلها رسالة تطلب التواصل مع المركز. */
+const PAYMENT = {
+  fee: '',
+  bank: { bankName: '', accountName: '', accountNo: '', iban: '' },
+  knet: { value: '' },
+};
+
+const SHIFTS = [
+  { id: 'first', label: 'الفترة الأولى', time: 'من 4:00 عصراً حتى 5:45 مغرباً' },
+  { id: 'second', label: 'الفترة الثانية', time: 'من 5:45 مغرباً حتى 7:30 عشاءً' },
+];
+const TEACHER_SHIFTS = [
+  { id: 'part1', label: 'الدوام الجزئي (الفترة الأولى)', time: 'من 3:45 عصراً حتى 5:45 مغرباً' },
+  { id: 'part2', label: 'الدوام الجزئي (الفترة الثانية)', time: 'من 5:45 مغرباً حتى 7:45 مساءً' },
+  { id: 'full', label: 'الدوام الكامل (الفترة الكاملة)', time: 'من 4:00 عصراً حتى 8:00 مساءً' },
+];
+
+const PROGRAMS = [
+  {
+    id: 'kuttab', name: 'حلقة الكتاب', tag: 'للأطفال: قراءة وحفظ وتربية',
+    desc: 'مشروع مخصص لتعليم الأطفال أسس القراءة العربية والقرآنية، حفظ الجزء الأخير (حزب الستين) من القرآن الكريم مع التجويد العملي، وتقديم دروس تربوية لتعزيز الأخلاق والسلوك القويم.',
+    points: ['أسس القراءة العربية والقرآنية', 'حفظ الجزء الأخير (حزب الستين) مع التجويد العملي', 'دروس تربوية لتعزيز الأخلاق والسلوك القويم'],
+  },
+  {
+    id: 'namudhaji', name: 'الحلقة النموذجية', tag: 'الحفظ مع التجويد',
+    desc: 'مشروع يركز على حفظ القرآن الكريم مع تطبيق أحكام التجويد العامة والعملية، لضمان تلاوة صحيحة خالية من اللحن الجلي والخفي.',
+    points: ['حفظ القرآن الكريم', 'تطبيق أحكام التجويد العامة والعملية', 'تلاوة صحيحة خالية من اللحن الجلي والخفي'],
+  },
+  {
+    id: 'huffaz', name: 'حلقة الحفظة', tag: 'الحفظ المكثف والإجازة',
+    desc: 'مشروع متكامل ومكثف لحفظ القرآن الكريم خلال ستة أعوام دراسية بنسبة إنجاز يومي عالية (تصل إلى 80%)، ويتضمن دراسة المتون العلمية (تحفة الأطفال والجزرية) لنيل الإجازة، وبرامج تحفيزية وترفيهية ومتابعة سلوكية مستمرة.',
+    points: ['حفظ القرآن الكريم خلال ستة أعوام دراسية', 'نسبة إنجاز يومي عالية تصل إلى 80%', 'دراسة المتون العلمية (تحفة الأطفال والجزرية) لنيل الإجازة', 'برامج تحفيزية وترفيهية ومتابعة سلوكية مستمرة'],
+  },
+];
+
+const READING = [
+  { id: 'alphabet', label: 'أعرف الحروف الهجائية (ألف، باء، تاء...)' },
+  { id: 'harakat', label: 'أستطيع قراءة الكلمات والحركات' },
+  { id: 'fluent', label: 'أستطيع قراءة الجمل والنصوص بطلاقة' },
+  { id: 'beginner', label: 'مبتدئ تماماً في القراءة' },
+];
+
+const SURAHS = 'الفاتحة،البقرة،آل عمران،النساء،المائدة،الأنعام،الأعراف،الأنفال،التوبة،يونس،هود،يوسف،الرعد،إبراهيم،الحجر،النحل،الإسراء،الكهف،مريم،طه،الأنبياء،الحج،المؤمنون،النور،الفرقان،الشعراء،النمل،القصص،العنكبوت،الروم،لقمان،السجدة،الأحزاب،سبأ،فاطر،يس،الصافات،ص،الزمر،غافر،فصلت،الشورى،الزخرف،الدخان،الجاثية،الأحقاف،محمد،الفتح،الحجرات،ق،الذاريات،الطور،النجم،القمر،الرحمن،الواقعة،الحديد،المجادلة،الحشر،الممتحنة،الصف،الجمعة،المنافقون،التغابن،الطلاق،التحريم،الملك،القلم،الحاقة،المعارج،نوح،الجن،المزمل،المدثر،القيامة،الإنسان،المرسلات،النبأ،النازعات،عبس،التكوير،الانفطار،المطففين،الانشقاق،البروج،الطارق،الأعلى،الغاشية،الفجر،البلد،الشمس،الليل،الضحى،الشرح،التين،العلق،القدر،البينة،الزلزلة،العاديات،القارعة،التكاثر،العصر،الهمزة،الفيل،قريش،الماعون،الكوثر،الكافرون،النصر،المسد،الإخلاص،الفلق،الناس'.split('،');
+
+const STATUS = {
+  pending: { label: 'قيد المراجعة', cls: 'bg-gold1 text-goldd' },
+  approved: { label: 'مقبول', cls: 'bg-em1 text-em9' },
+  rejected: { label: 'مرفوض', cls: 'bg-dangerbg text-danger' },
+};
+const PAY_STATUS = {
+  unpaid: { label: 'غير مدفوع', cls: 'bg-dangerbg text-danger' },
+  review: { label: 'بانتظار التحقق من الإيصال', cls: 'bg-gold1 text-goldd' },
+  cash: { label: 'دفع نقدي بالمقر (بانتظار الاستلام)', cls: 'bg-char text-gold1' },
+  paid: { label: 'مدفوع', cls: 'bg-em1 text-em9' },
+};
+const METHODS = { bank: 'تحويل بنكي', knet: 'كي نت (KNet)', cash: 'نقدًا في المقر' };
+const KINDS = { new: 'تسجيل جديد', renewal: 'تجديد اشتراك', fee: 'رسوم' };
+
+const CHART = { em: '#0A4A39', gold: '#C6A055', char: '#161C1A', em2: '#177A5C', mist: '#E6ECE9', danger: '#A33A2B' };
+
+/* =====================================================================
+   دوال مساعدة
+   ===================================================================== */
+const uid = (p) => p + Math.random().toString(36).slice(2, 8);
+const refNo = (p) => p + '-' + Math.floor(100000 + Math.random() * 900000);
+const digits = (s) => String(s || '').replace(/[٠-٩]/g, (d) => '٠١٢٣٤٥٦٧٨٩'.indexOf(d)).replace(/\D/g, '');
+const validPhone = (v) => { const d = digits(v); return d.length >= 8 && d.length <= 15; };
+const phoneKey = (s) => digits(s).slice(-8);
+const norm = (s) => String(s || '').replace(/[ً-ْـ]/g, '').replace(/[أإآ]/g, 'ا').replace(/ة/g, 'ه').replace(/ى/g, 'ي').replace(/\s+/g, ' ').trim();
+const shiftOf = (list, id) => list.find((s) => s.id === id);
+const shiftText = (list, id) => { const s = shiftOf(list, id); return s ? s.label + ' · ' + s.time : 'غير محدد'; };
+const programName = (id) => (PROGRAMS.find((p) => p.id === id) || {}).name || 'غير محدد';
+const NATIONALITIES = ['كويتي', 'سعودي', 'مصري', 'سوري', 'أردني', 'لبناني', 'فلسطيني', 'عراقي', 'يمني', 'سوداني', 'هندي', 'باكستاني', 'بنغلاديشي'];
+const RELATIONS = ['الأب', 'الأم', 'غير ذلك'];
+const civilValid = (v) => digits(v).length === 12;
+const relationText = (r) => r.relation === 'غير ذلك' ? (r.relationOther || 'غير ذلك') : (r.relation || '—');
+const mosqueName = (id) => (MOSQUES.find((m) => m.id === id) || {}).name || 'غير محدد';
+const mosqueFull = (id) => { const m = MOSQUES.find((x) => x.id === id); return m ? m.name + ' (' + m.area + ')' : 'غير محدد'; };
+const roleLabel = (s) => s.title || (s.role === 'supervisor' ? (s.gender === 'أنثى' ? 'مشرفة' : 'مشرف') : (s.gender === 'أنثى' ? 'معلمة' : 'معلم'));
+const slotHolder = (db, mosqueId, gender, excludeId) => db.teachers.find((t) => t.role === 'supervisor' && t.mosque === mosqueId && t.gender === gender && t.id !== excludeId);
+const memText = (r) => r.noMem ? 'لا يوجد حفظ سابق (مبتدئ)' : (r.memFrom && r.memTo ? 'من ' + r.memFrom + ' إلى ' + r.memTo : 'لم يُحدَّد');
+const readingLabels = (r) => (r.reading || []).map((id) => (READING.find((x) => x.id === id) || {}).label).filter(Boolean);
+const fmtDate = (ts) => {
+  if (!ts) return '—';
+  try { return new Date(ts).toLocaleDateString('ar-KW-u-nu-latn', { day: 'numeric', month: 'long', year: 'numeric' }); }
+  catch (e) { return ''; }
+};
+const monthLabel = (ts) => {
+  try { return new Date(ts).toLocaleDateString('ar-KW-u-nu-latn', { month: 'long', year: 'numeric' }); }
+  catch (e) { return ''; }
+};
+const monthKey = (ts) => { const d = new Date(ts); return d.getFullYear() + '-' + String(d.getMonth() + 1).padStart(2, '0'); };
+
+function copyText(text, toast) {
+  try {
+    navigator.clipboard.writeText(text).then(() => toast('تم النسخ'), () => toast('تعذّر النسخ، انسخ النص يدويًا'));
+  } catch (e) { toast('تعذّر النسخ، انسخ النص يدويًا'); }
+}
+
+function shrinkImage(file, max = 900, quality = 0.72) {
+  return new Promise((resolve, reject) => {
+    const fr = new FileReader();
+    fr.onerror = reject;
+    fr.onload = () => {
+      const img = new Image();
+      img.onerror = reject;
+      img.onload = () => {
+        const sc = Math.min(1, max / Math.max(img.width, img.height));
+        const c = document.createElement('canvas');
+        c.width = Math.round(img.width * sc);
+        c.height = Math.round(img.height * sc);
+        c.getContext('2d').drawImage(img, 0, 0, c.width, c.height);
+        resolve(c.toDataURL('image/jpeg', quality));
+      };
+      img.src = fr.result;
+    };
+    fr.readAsDataURL(file);
+  });
+}
+
+/* =====================================================================
+   قاعدة البيانات المحلية (localStorage)
+   ===================================================================== */
+function makeSeed() {
+  const now = Date.now();
+  const day = 86400000;
+  const mk = (o) => ({ sample: true, renewals: 0, lastRenewal: null, renewMonth: null, payStatus: 'unpaid', payments: [], ...o });
+  const pay = (o) => ({ id: uid('pay'), month: monthLabel(now), proof: null, receiptNo: '', verified: null, ...o });
+  return {
+    levels: [
+      'المستوى التمهيدي (القاعدة النورانية)',
+      'المستوى الأول (الحروف والحركات)',
+      'المستوى الثاني (القراءة والتجويد)',
+      'المستوى الثالث (حفظ جزء عمّ)',
+      'المستوى الرابع (الحفظ المتوسط)',
+      'المستوى المتقدم (المراجعة والإتقان)',
+    ],
+    teachers: [
+      { id: 't1', role: 'supervisor', mosque: 'hazzam', name: 'الشيخ أحمد الكندري (مثال)', gender: 'ذكر', phone: '0096555512345', shift: 'full', bio: 'إجازة برواية حفص عن عاصم، خبرة 12 سنة' },
+      { id: 't2', role: 'teacher', mosque: 'zayer', name: 'الأستاذة مريم العتيبي (مثال)', gender: 'أنثى', phone: '0096555523456', shift: 'part1', bio: 'متخصصة في تعليم الأطفال والنساء' },
+      { id: 't3', role: 'supervisor', mosque: 'urwa', name: 'الأستاذة فاطمة الرشيدي (مثال)', gender: 'أنثى', phone: '0096555534567', shift: 'part2', bio: 'ماجستير في اللغة العربية وآدابها' },
+      { id: 't4', role: 'teacher', mosque: 'yousefi', name: 'الأستاذ يوسف المطيري (مثال)', gender: 'ذكر', phone: '0096555545678', shift: 'full', bio: 'مرشد تربوي ومدرب مهارات' },
+    ],
+    registrations: [
+      mk({ id: 'r0', mosque: 'hazzam', nationality: 'كويتي', civilId: '300000000001', guardianName: 'فهد الحربي (مثال)', relation: 'الأب', relationOther: '', guardianCivil: '280000000001', occupation: 'موظف حكومي', ref: 'GH-100001', name: 'سلمان الحربي (مثال)', age: 9, gender: 'ذكر', phone: '0096599001122', program: 'kuttab', level: 'المستوى الثالث (حفظ جزء عمّ)', shift: 'first', noMem: false, memFrom: 'سورة الناس', memTo: 'سورة الضحى', reading: ['alphabet', 'harakat'], bgNotes: 'يقرأ بمساعدة والدته في المنزل', status: 'pending', createdAt: now - day }),
+      mk({ id: 'r1', mosque: 'zayer', nationality: 'كويتية', civilId: '300000000002', guardianName: 'نورة العنزي (مثال)', relation: 'الأم', relationOther: '', guardianCivil: '285000000002', occupation: 'معلمة', ref: 'GH-100002', name: 'ريم العنزي (مثال)', age: 7, gender: 'أنثى', phone: '0096566778899', program: 'kuttab', level: 'المستوى التمهيدي (القاعدة النورانية)', shift: 'second', noMem: true, memFrom: '', memTo: '', reading: ['beginner'], bgNotes: '', status: 'pending', createdAt: now - 0.6 * day, payStatus: 'review', payments: [pay({ kind: 'new', method: 'bank', receiptNo: 'TRX-48213', createdAt: now - 0.5 * day })] }),
+      mk({ id: 'r2', mosque: 'urwa', nationality: 'مصري', civilId: '300000000003', guardianName: 'خالد الدوسري (مثال)', relation: 'الأب', relationOther: '', guardianCivil: '275000000003', occupation: 'مهندس', ref: 'GH-100003', name: 'عمر الدوسري (مثال)', age: 14, gender: 'ذكر', phone: '0096550112233', program: 'huffaz', level: 'المستوى المتقدم (المراجعة والإتقان)', shift: 'first', noMem: false, memFrom: 'جزء 1', memTo: 'جزء 5', reading: ['alphabet', 'harakat', 'fluent'], bgNotes: 'أتمّ حفظ خمسة أجزاء ويرغب في المراجعة', status: 'approved', createdAt: now - 70 * day, renewals: 2, lastRenewal: now - 2 * day, renewMonth: monthKey(now), payStatus: 'paid', payments: [pay({ kind: 'renewal', method: 'knet', receiptNo: 'KN-77310', verified: true, createdAt: now - 2 * day })] }),
+      mk({ id: 'r3', mosque: 'abusufyan', nationality: 'سعودية', civilId: '300000000004', guardianName: 'سعد المطيري (مثال)', relation: 'الأب', relationOther: '', guardianCivil: '278000000004', occupation: 'تاجر', ref: 'GH-100004', name: 'جود المطيري (مثال)', age: 10, gender: 'أنثى', phone: '0096566554433', program: 'namudhaji', level: 'المستوى الثاني (القراءة والتجويد)', shift: 'first', noMem: false, memFrom: 'سورة الفاتحة', memTo: 'سورة البقرة', reading: ['alphabet', 'harakat'], bgNotes: '', status: 'approved', createdAt: now - 3 * day, payStatus: 'cash', payments: [pay({ kind: 'new', method: 'cash', createdAt: now - 2.5 * day })] }),
+      mk({ id: 'r4', mosque: 'yousefi', nationality: 'كويتي', civilId: '300000000005', guardianName: 'محمد القطان (مثال)', relation: 'غير ذلك', relationOther: 'الجد', guardianCivil: '260000000005', occupation: 'متقاعد', ref: 'GH-100005', name: 'يوسف القطان (مثال)', age: 8, gender: 'ذكر', phone: '0096555667788', program: 'kuttab', level: 'المستوى الأول (الحروف والحركات)', shift: 'second', noMem: true, memFrom: '', memTo: '', reading: ['alphabet'], bgNotes: '', status: 'approved', createdAt: now - 4 * day, payStatus: 'paid', payments: [pay({ kind: 'new', method: 'bank', receiptNo: 'TRX-30871', verified: true, createdAt: now - 3.8 * day })] }),
+    ],
+    applications: [
+      { id: 'p0', mosque: 'zayer', ref: 'GT-200001', name: 'خالد الفهد (مثال)', gender: 'ذكر', phone: '0096597711223', qualifications: 'بكالوريوس لغة عربية، دورات في طرق التدريس', years: 4, shift: 'part2', notes: 'أرغب بالتدريس عن بُعد أيضًا', status: 'pending', createdAt: now - 0.3 * day },
+    ],
+  };
+}
+
+function loadDb() {
+  try {
+    const raw = localStorage.getItem(STORE_KEY);
+    if (raw) {
+      const d = JSON.parse(raw);
+      if (d && Array.isArray(d.levels) && Array.isArray(d.registrations) && Array.isArray(d.applications)) return { ...makeSeed(), ...d };
+    }
+  } catch (e) {}
+  return makeSeed();
+}
+function saveDb(db) {
+  try { localStorage.setItem(STORE_KEY, JSON.stringify(db)); return true; }
+  catch (e) { return false; }
+}
+
+function addPayment(setDb, recId, p) {
+  setDb((d) => ({
+    ...d,
+    registrations: d.registrations.map((r) => r.id !== recId ? r : { ...r, payments: [p, ...(r.payments || [])], payStatus: p.method === 'cash' ? 'cash' : 'review' }),
+  }));
+}
+
+const inputCls = 'w-full rounded-xl border border-line bg-paper px-4 py-3 text-base text-ink shadow-sm transition placeholder:text-mute/60 hover:border-em7/50 focus:border-em9 focus:outline-none disabled:opacity-50';
+
+/* =====================================================================
+   الأيقونات والعناصر المشتركة
+   ===================================================================== */
+const ICONS = {
+  lock: <><rect x="4" y="11" width="16" height="9" rx="2" /><path d="M8 11V8a4 4 0 0 1 8 0v3" /></>,
+  phone: <path d="M5 4h4l2 5-2.5 1.5a11 11 0 0 0 5 5L15 13l5 2v4a1 1 0 0 1-1 1A16 16 0 0 1 4 5a1 1 0 0 1 1-1z" />,
+  copy: <><rect x="9" y="9" width="11" height="11" rx="2" /><path d="M5 15V6a2 2 0 0 1 2-2h9" /></>,
+  check: <path d="M5 12.5l4.5 4.5L19 7.5" />,
+  left: <path d="M15 6l-6 6 6 6" />,
+  right: <path d="M9 6l6 6-6 6" />,
+  book: <><path d="M4 5.5C4 4.7 4.7 4 5.5 4H11v15H5.5A1.5 1.5 0 0 1 4 17.5v-12Z" /><path d="M20 5.5c0-.8-.7-1.5-1.5-1.5H13v15h5.5c.8 0 1.5-.7 1.5-1.5v-12Z" /></>,
+  user: <><circle cx="12" cy="8" r="3.5" /><path d="M5 20c0-3.6 3-6 7-6s7 2.4 7 6" /></>,
+  clock: <><circle cx="12" cy="12" r="9" /><path d="M12 7v5l3 2" /></>,
+  chat: <><path d="M4 20l1.4-4.2A8 8 0 1 1 8.3 18.7L4 20z" /><path d="M9.2 8.6c.3 2.6 2.6 4.9 5.2 5.2l1-1.2-1.8-1-.8.6c-.9-.4-1.7-1.2-2.1-2.1l.6-.8-1-1.8-1.1 1.1z" /></>,
+  cash: <><rect x="3" y="6" width="18" height="12" rx="2" /><circle cx="12" cy="12" r="2.5" /></>,
+  bank: <><path d="M3 10l9-6 9 6" /><path d="M5 10v8M9.5 10v8M14.5 10v8M19 10v8M3 20h18" /></>,
+  card: <><rect x="3" y="5" width="18" height="14" rx="2" /><path d="M3 10h18" /></>,
+  refresh: <><path d="M20 11a8 8 0 0 0-14-4.5L4 9" /><path d="M4 4v5h5" /><path d="M4 13a8 8 0 0 0 14 4.5L20 15" /><path d="M20 20v-5h-5" /></>,
+  upload: <><path d="M12 16V5" /><path d="M7.5 9.5L12 5l4.5 4.5" /><path d="M5 19h14" /></>,
+  pin: <><path d="M12 21s7-6 7-11a7 7 0 1 0-14 0c0 5 7 11 7 11z" /><circle cx="12" cy="10" r="2.5" /></>,
+  userplus: <><circle cx="10" cy="8" r="3.5" /><path d="M3 20c0-3.6 3-6 7-6s7 2.4 7 6" /><path d="M19 8v6M16 11h6" /></>,
+  close: <path d="M6 6l12 12M18 6L6 18" />,
+};
+function Icon({ n, s = 20, className = '' }) {
+  return <svg width={s} height={s} viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1.8" strokeLinecap="round" strokeLinejoin="round" aria-hidden="true" className={className}>{ICONS[n]}</svg>;
+}
+
+function Sprout({ size = 34 }) {
+  return (
+    <svg width={size} height={size} viewBox="0 0 32 32" aria-hidden="true">
+      <path d="M16 29V15" stroke="#F3E8C8" strokeWidth="2.4" strokeLinecap="round" fill="none" />
+      <path d="M16 16C16 9 11 6 5 6c0 7 4 10 11 10Z" fill="#C6A055" />
+      <path d="M16 13c0-5 3.5-8 9-8 0 5-3 8-9 8Z" fill="#F3E8C8" />
+    </svg>
+  );
+}
+
+function WhatsAppFab() {
+  return (
+    <a href={WA_URL} target="_blank" rel="noopener noreferrer" aria-label="تواصل معنا عبر واتساب"
+      className="fixed bottom-6 right-6 z-30 flex h-14 w-14 items-center justify-center rounded-full text-white shadow-xl ring-4 ring-white/80 transition duration-200 hover:scale-105"
+      style={{ background: '#25D366', right: 'max(24px, env(safe-area-inset-right, 0px))', bottom: 'calc(24px + env(safe-area-inset-bottom, 0px))' }}>
+      <Icon n="chat" s={30} />
+    </a>
+  );
+}
+
+function Field({ label, error, hint, children }) {
+  return (
+    <label className="block">
+      <span className="mb-1.5 block text-sm font-bold text-em9">{label}</span>
+      {children}
+      {hint && !error && <span className="mt-1 block text-xs text-mute">{hint}</span>}
+      {error && <span role="alert" className="mt-1 block text-sm font-medium text-danger">{error}</span>}
+    </label>
+  );
+}
+
+function Pill({ status }) {
+  const s = STATUS[status] || STATUS.pending;
+  return <span className={'inline-block whitespace-nowrap rounded-full px-3 py-1 text-xs font-bold ' + s.cls}>{s.label}</span>;
+}
+function PayPill({ status }) {
+  const s = PAY_STATUS[status] || PAY_STATUS.unpaid;
+  return <span className={'inline-block rounded-full px-3 py-1 text-xs font-bold ' + s.cls}>{s.label}</span>;
+}
+
+function Btn({ kind = 'primary', className = '', ...p }) {
+  const kinds = {
+    primary: 'bg-em9 text-white shadow-sm hover:bg-em8',
+    gold: 'bg-gold text-ink shadow-sm hover:brightness-105',
+    ghost: 'border border-line bg-paper text-em9 hover:border-em7/50 hover:bg-em1',
+    danger: 'bg-dangerbg text-danger hover:brightness-95',
+    dark: 'bg-char text-white hover:bg-char2',
+  };
+  return <button {...p} className={'rounded-xl px-5 py-2.5 text-sm font-bold transition duration-200 disabled:opacity-50 ' + kinds[kind] + ' ' + className} />;
+}
+
+function Toast({ msg }) {
+  if (!msg) return null;
+  return (
+    <div role="status" className="rise fixed bottom-24 left-1/2 z-50 max-w-[90vw] -translate-x-1/2 rounded-xl bg-char px-5 py-3 text-sm font-bold text-white shadow-xl ring-1 ring-gold/40">
+      {msg}
+    </div>
+  );
+}
+
+function Tabs({ tabs, value, onChange, label }) {
+  return (
+    <div role="tablist" aria-label={label} className="noscroll flex gap-1 overflow-x-auto rounded-2xl bg-char p-1.5">
+      {tabs.map((t) => (
+        <button key={t.id} role="tab" aria-selected={value === t.id} onClick={() => onChange(t.id)}
+          className={'shrink-0 flex-1 whitespace-nowrap rounded-xl px-4 py-2.5 text-sm font-bold transition duration-200 ' +
+            (value === t.id ? 'bg-gold text-ink shadow' : 'text-white/80 hover:bg-white/10')}>
+          {t.label}
+          {t.count ? <span className={'ms-2 rounded-full px-2 py-0.5 text-xs ' + (value === t.id ? 'bg-char text-gold1' : 'bg-gold text-ink')}>{t.count}</span> : null}
+        </button>
+      ))}
+    </div>
+  );
+}
+
+function SectionTitle({ title, sub }) {
+  return (
+    <div className="mb-5">
+      <h2 className="font-brand text-3xl font-bold text-em9">{title}</h2>
+      <div className="mt-2 h-px w-16 bg-gold" />
+      {sub && <p className="mt-3 max-w-2xl text-base text-mute">{sub}</p>}
+    </div>
+  );
+}
+
+function Empty({ text }) {
+  return <p className="rounded-2xl border border-dashed border-line bg-paper px-4 py-10 text-center text-mute">{text}</p>;
+}
+function Row({ k, v }) {
+  return <div className="flex min-w-0 gap-2"><dt className="shrink-0 text-mute">{k}:</dt><dd className="min-w-0 break-words font-medium">{v}</dd></div>;
+}
+
+function RadioCard({ id, name, checked, onChange, title, time, icon }) {
+  return (
+    <label htmlFor={id} className={'flex cursor-pointer items-start gap-3 rounded-xl border px-4 py-3 transition duration-200 ' + (checked ? 'border-em9 bg-em1 shadow-sm' : 'border-line bg-paper hover:border-em7/50')}>
+      <input id={id} type="radio" name={name} checked={checked} onChange={onChange} className="mt-1 h-5 w-5 shrink-0 accent-em9" />
+      {icon && <Icon n={icon} s={22} className="mt-0.5 shrink-0 text-em9" />}
+      <span className="min-w-0">
+        <span className="block text-sm font-bold text-em9">{title}</span>
+        {time && <span className="block text-sm text-ink/80">{time}</span>}
+      </span>
+    </label>
+  );
+}
+
+function Check({ id, checked, onChange, children }) {
+  return (
+    <label htmlFor={id} className={'flex cursor-pointer items-start gap-3 rounded-xl border px-4 py-3 transition duration-200 ' + (checked ? 'border-em9 bg-em1' : 'border-line bg-paper hover:border-em7/50')}>
+      <input id={id} type="checkbox" checked={checked} onChange={onChange} className="mt-0.5 h-5 w-5 shrink-0 accent-em9" />
+      <span className="min-w-0 text-sm font-medium">{children}</span>
+    </label>
+  );
+}
+
+function MemSelect({ id, label, value, onChange, disabled }) {
+  return (
+    <label className="block">
+      <span className="mb-1.5 block text-sm font-bold text-em9">{label}</span>
+      <select id={id} className={inputCls} value={value} onChange={(e) => onChange(e.target.value)} disabled={disabled}>
+        <option value="">اختر…</option>
+        <optgroup label="الأجزاء">
+          {Array.from({ length: 30 }, (_, i) => <option key={'j' + i} value={'جزء ' + (i + 1)}>جزء {i + 1}</option>)}
+        </optgroup>
+        <optgroup label="السور">
+          {SURAHS.map((s) => <option key={s} value={'سورة ' + s}>سورة {s}</option>)}
+        </optgroup>
+      </select>
+    </label>
+  );
+}
+
+function Steps({ current, labels }) {
+  return (
+    <ol className="mb-5 flex items-center gap-2">
+      {labels.map((l, i) => {
+        const n = i + 1;
+        const done = n < current;
+        const on = n === current;
+        return (
+          <li key={l} className="flex flex-1 items-center gap-2">
+            <span className={'flex h-8 w-8 shrink-0 items-center justify-center rounded-full text-sm font-extrabold ' + (done ? 'bg-em9 text-gold1' : on ? 'bg-gold text-ink' : 'bg-line text-mute')}>
+              {done ? <Icon n="check" s={16} /> : n}
+            </span>
+            <span className={'text-sm font-bold ' + (on ? 'text-em9' : 'text-mute')}>{l}</span>
+            {i < labels.length - 1 && <span className="h-px flex-1 bg-line" />}
+          </li>
+        );
+      })}
+    </ol>
+  );
+}
+
+function Receipt({ title, ref_, rows, onNew, newLabel, children }) {
+  return (
+    <div className="rise mx-auto max-w-xl rounded-3xl border border-gold/60 bg-paper p-6 shadow-lg sm:p-8">
+      <div className="mb-5 flex items-center gap-4">
+        <span className="flex h-12 w-12 shrink-0 items-center justify-center rounded-full bg-em9 text-gold1"><Icon n="check" s={24} /></span>
+        <div className="min-w-0">
+          <h3 className="font-brand text-2xl font-bold text-em9">{title}</h3>
+          <p className="text-sm text-mute">احتفظ برقم المرجع للمتابعة مع المركز</p>
+        </div>
+      </div>
+      <div className="mb-5 rounded-2xl bg-char px-4 py-3 text-center">
+        <span className="text-xs text-white/70">رقم المرجع</span>
+        <div dir="ltr" className="font-brand text-3xl font-bold tracking-widest text-gold1">{ref_}</div>
+      </div>
+      <dl className="divide-y divide-line">
+        {rows.map(([k, v]) => (
+          <div key={k} className="flex flex-wrap justify-between gap-x-4 gap-y-0.5 py-2.5">
+            <dt className="text-sm text-mute">{k}</dt>
+            <dd className="min-w-0 break-words text-sm font-bold">{v}</dd>
+          </div>
+        ))}
+      </dl>
+      {children}
+      <div className="mt-5 rounded-xl bg-em1 px-4 py-3 text-sm text-em9">
+        للاستفسار تواصل مع المركز: <span dir="ltr" className="font-bold tabular-nums">{CENTER_PHONE}</span>
+      </div>
+      <Btn kind="ghost" className="mt-4 w-full" onClick={onNew}>{newLabel}</Btn>
+    </div>
+  );
+}
+
+/* =====================================================================
+   الاتصال والدعم
+   ===================================================================== */
+function ContactBand({ toast }) {
+  return (
+    <section aria-labelledby="contact-h" className="geo-char overflow-hidden rounded-3xl px-6 py-9 text-white sm:px-10">
+      <div className="flex flex-wrap items-center justify-between gap-6">
+        <div className="min-w-0">
+          <h2 id="contact-h" className="font-brand text-3xl font-bold text-gold1">الاتصال والدعم</h2>
+          <p className="mt-2 max-w-md text-base text-white/80">للاستفسار عن التسجيل والحلقات وأوقات الدوام والرسوم، تواصل مع المركز.</p>
+          <p className="mt-4 flex items-start gap-2 text-sm text-white/90"><Icon n="pin" s={18} className="mt-0.5 shrink-0 text-gold" /><span>{ADDRESS}</span></p>
+        </div>
+        <div className="flex flex-col items-start gap-3">
+          <span dir="ltr" className="select-all font-brand text-4xl font-bold tabular-nums text-white sm:text-5xl">{CENTER_PHONE}</span>
+          <div className="flex flex-wrap gap-2">
+            <button onClick={() => copyText(CENTER_PHONE, toast)} className="flex items-center gap-2 rounded-xl border border-white/25 px-4 py-2.5 text-sm font-bold text-white transition hover:bg-white/10">
+              <Icon n="copy" s={18} />نسخ الرقم
+            </button>
+            <a href={CENTER_TEL} className="flex items-center gap-2 rounded-xl bg-gold px-5 py-2.5 text-sm font-bold text-ink transition hover:brightness-105">
+              <Icon n="phone" s={18} />اتصال
+            </a>
+            <a href={WA_URL} target="_blank" rel="noopener noreferrer" className="flex items-center gap-2 rounded-xl px-5 py-2.5 text-sm font-bold text-white transition hover:brightness-105" style={{ background: '#25D366' }}>
+              <Icon n="chat" s={18} />واتساب
+            </a>
+          </div>
+        </div>
+      </div>
+    </section>
+  );
+}
+
+/* =====================================================================
+   الحلقات وأوقات الدوام
+   ===================================================================== */
+function ProgramTeasers({ onOpen }) {
+  return (
+    <div className="grid gap-4 md:grid-cols-3">
+      {PROGRAMS.map((p) => (
+        <button key={p.id} onClick={() => onOpen(p.id)}
+          className="group flex flex-col gap-3 rounded-2xl border border-line bg-paper p-5 text-start shadow-sm transition duration-300 hover:-translate-y-1 hover:border-gold hover:shadow-lg">
+          <div>
+            <h3 className="font-brand text-2xl font-bold text-em9">{p.name}</h3>
+            <p className="text-sm font-bold text-goldd">{p.tag}</p>
+          </div>
+          <p className="line-clamp-4 text-sm leading-7 text-ink/80">{p.desc}</p>
+          <span className="mt-auto flex items-center gap-1.5 pt-2 text-sm font-bold text-em9">
+            التفاصيل والتسجيل
+            <Icon n="left" s={16} className="transition group-hover:-translate-x-1" />
+          </span>
+        </button>
+      ))}
+    </div>
+  );
+}
+
+function ProgramsPanel({ open, setOpen, onRegister }) {
+  const cur = PROGRAMS.find((p) => p.id === open) || PROGRAMS[0];
+  return (
+    <div className="grid gap-4 md:grid-cols-[minmax(0,2fr)_minmax(0,3fr)]">
+      <div role="tablist" aria-label="الحلقات والبرامج" className="flex flex-col gap-2">
+        {PROGRAMS.map((p) => (
+          <button key={p.id} role="tab" aria-selected={cur.id === p.id} onClick={() => setOpen(p.id)}
+            className={'rounded-2xl border px-5 py-4 text-start transition duration-200 ' + (cur.id === p.id ? 'border-char bg-char text-white shadow-lg' : 'border-line bg-paper hover:border-gold')}>
+            <span className="block font-brand text-xl font-bold">{p.name}</span>
+            <span className={'mt-0.5 block text-sm ' + (cur.id === p.id ? 'text-gold' : 'text-mute')}>{p.tag}</span>
+          </button>
+        ))}
+      </div>
+      <article key={cur.id} className="rise overflow-hidden rounded-3xl border border-line bg-paper shadow-sm">
+        <div className="geo px-6 py-6 sm:px-8">
+          <h3 className="font-brand text-3xl font-bold text-gold1">{cur.name}</h3>
+          <p className="mt-1 text-sm text-white/80">{cur.tag}</p>
+        </div>
+        <div className="space-y-5 p-6 sm:p-8">
+          <p className="text-base leading-8">{cur.desc}</p>
+          <ul className="space-y-3">
+            {cur.points.map((pt) => (
+              <li key={pt} className="flex items-start gap-3 text-sm font-medium">
+                <span className="mt-0.5 flex h-6 w-6 shrink-0 items-center justify-center rounded-full bg-gold1 text-goldd"><Icon n="check" s={14} /></span>
+                <span className="min-w-0 leading-6">{pt}</span>
+              </li>
+            ))}
+          </ul>
+          <Btn kind="primary" className="w-full py-3 text-base sm:w-auto" onClick={() => onRegister(cur.id)}>سجّل في {cur.name}</Btn>
+        </div>
+      </article>
+    </div>
+  );
+}
+
+function ShiftTable({ title, list }) {
+  return (
+    <section className="rounded-2xl border border-line bg-paper p-5 shadow-sm">
+      <h3 className="mb-3 flex items-center gap-2 font-brand text-xl font-bold text-em9"><Icon n="clock" s={20} />{title}</h3>
+      <ul className="divide-y divide-line">
+        {list.map((s) => (
+          <li key={s.id} className="flex flex-wrap items-baseline justify-between gap-x-4 py-3">
+            <span className="text-sm font-bold">{s.label}</span>
+            <span className="text-sm text-ink/80">{s.time}</span>
+          </li>
+        ))}
+      </ul>
+    </section>
+  );
+}
+
+/* =====================================================================
+   دفع الرسوم
+   ===================================================================== */
+function InfoRow({ k, v, toast }) {
+  const isLink = /^https?:\/\//i.test(v);
+  return (
+    <div className="flex flex-wrap items-center justify-between gap-2 py-2.5">
+      <dt className="text-sm text-mute">{k}</dt>
+      <dd className="flex min-w-0 items-center gap-2">
+        {isLink
+          ? <a href={v} target="_blank" rel="noopener noreferrer" className="min-w-0 break-all text-sm font-bold text-em9 underline">{v}</a>
+          : <span dir="ltr" className="min-w-0 select-all break-all text-sm font-bold tabular-nums">{v}</span>}
+        <button type="button" onClick={() => copyText(v, toast)} aria-label={'نسخ ' + k} className="rounded-lg border border-line p-1.5 text-em9 hover:bg-em1"><Icon n="copy" s={16} /></button>
+      </dd>
+    </div>
+  );
+}
+
+function NoDetails() {
+  return (
+    <p className="rounded-xl bg-gold1 px-4 py-3 text-sm text-goldd">
+      يزوّدك المركز ببيانات الحساب عند التواصل معه. اطلبها عبر{' '}
+      <a href={WA_URL} target="_blank" rel="noopener noreferrer" className="font-bold underline">واتساب</a>{' '}
+      أو اتصل على <span dir="ltr" className="font-bold tabular-nums">{CENTER_PHONE}</span>.
+    </p>
+  );
+}
+
+function MethodDetails({ method, toast }) {
+  if (method === 'cash') {
+    return (
+      <div className="rounded-xl bg-fog p-4 text-sm">
+        <p className="font-bold text-em9">الدفع نقدًا في مقر المركز</p>
+        <p className="mt-1 flex items-start gap-2"><Icon n="pin" s={18} className="mt-0.5 shrink-0 text-goldd" /><span>{ADDRESS}</span></p>
+        <p className="mt-2 text-mute">سلّم الرسوم لإدارة المركز واذكر رقم المرجع. تتحدث الحالة إلى «مدفوع» بعد استلام المبلغ.</p>
+      </div>
+    );
+  }
+  const items = method === 'bank'
+    ? [['اسم البنك', PAYMENT.bank.bankName], ['اسم صاحب الحساب', PAYMENT.bank.accountName], ['رقم الحساب', PAYMENT.bank.accountNo], ['رقم الآيبان (IBAN)', PAYMENT.bank.iban]]
+    : [['رقم كي نت أو رابط الدفع', PAYMENT.knet.value]];
+  const filled = items.filter((i) => i[1]);
+  return (
+    <div className="space-y-3 rounded-xl bg-fog p-4">
+      <p className="text-sm font-bold text-em9">{method === 'bank' ? 'بيانات التحويل البنكي' : 'بيانات الدفع عبر كي نت'}</p>
+      {filled.length === 0 ? <NoDetails /> : <dl className="divide-y divide-line">{filled.map(([k, v]) => <InfoRow key={k} k={k} v={v} toast={toast} />)}</dl>}
+      <ol className="list-decimal space-y-1 ps-5 text-sm text-ink/85">
+        <li>حوّل مبلغ الرسوم عبر الوسيلة المذكورة.</li>
+        <li>احتفظ بإيصال العملية أو لقطة شاشة لها.</li>
+        <li>أدخل رقم الإيصال أو ارفع صورته في النموذج.</li>
+        <li>تراجع الإدارة الإيصال وتحدّث حالة الدفع إلى «مدفوع».</li>
+      </ol>
+    </div>
+  );
+}
+
+function PaymentInfoTab({ toast }) {
+  return (
+    <div className="space-y-4">
+      {PAYMENT.fee && <p className="rounded-2xl border border-gold/50 bg-paper px-5 py-4 text-sm">قيمة الرسوم الشهرية: <span className="font-extrabold text-em9">{PAYMENT.fee}</span></p>}
+      <div className="grid gap-4 md:grid-cols-2">
+        {['bank', 'knet', 'cash'].map((m) => (
+          <section key={m} className="rounded-2xl border border-line bg-paper p-5 shadow-sm">
+            <h3 className="mb-3 flex items-center gap-2 font-brand text-xl font-bold text-em9"><Icon n={m === 'bank' ? 'bank' : m === 'knet' ? 'card' : 'cash'} s={22} />{METHODS[m]}</h3>
+            <MethodDetails method={m} toast={toast} />
+          </section>
+        ))}
+      </div>
+      <p className="rounded-2xl bg-em1 px-5 py-4 text-sm text-em9">بعد التحويل أرسل رقم الإيصال أو صورته من تبويب «إعادة التسجيل / تجديد الاشتراك»، أو مباشرة بعد إتمام تسجيل طالب جديد.</p>
+    </div>
+  );
+}
+
+function PaymentStep({ rec, kind, onSubmit, onSkip, toast }) {
+  const [method, setMethod] = useState('bank');
+  const [receiptNo, setReceiptNo] = useState('');
+  const [proof, setProof] = useState(null);
+  const [busy, setBusy] = useState(false);
+  const [err, setErr] = useState('');
+  const fileRef = useRef(null);
+
+  const pick = async (e) => {
+    const file = e.target.files && e.target.files[0];
+    if (!file) return;
+    if (!file.type.startsWith('image/')) { setErr('يرجى رفع صورة الإيصال بصيغة JPG أو PNG'); return; }
+    if (file.size > 10 * 1024 * 1024) { setErr('حجم الصورة كبير، اختر صورة أصغر من 10 ميجابايت'); return; }
+    setBusy(true);
+    try {
+      const data = await shrinkImage(file);
+      setProof({ data, name: file.name });
+      setErr('');
+    } catch (x) { setErr('تعذّر قراءة الصورة، جرّب صورة أخرى'); }
+    setBusy(false);
+  };
+
+  const submit = (e) => {
+    e.preventDefault();
+    const no = receiptNo.trim();
+    if (method !== 'cash') {
+      if (!no && !proof) { setErr('أدخل رقم إيصال التحويل أو ارفع صورته'); return; }
+      if (no && no.length < 4) { setErr('رقم الإيصال قصير، تأكد منه'); return; }
+    }
+    setErr('');
+    onSubmit({ id: uid('pay'), kind, month: monthLabel(Date.now()), method, receiptNo: method === 'cash' ? '' : no, proof: method === 'cash' ? null : (proof ? proof.data : null), proofName: proof ? proof.name : '', createdAt: Date.now(), verified: null });
+  };
+
+  return (
+    <form onSubmit={submit} noValidate className="rise mx-auto max-w-2xl space-y-5 rounded-3xl border border-line bg-paper p-5 shadow-sm sm:p-8">
+      <div>
+        <h3 className="font-brand text-2xl font-bold text-em9">دفع الرسوم</h3>
+        <p className="mt-1 text-sm text-mute">الطالب: <span className="font-bold text-ink">{rec.name}</span> · رقم المرجع <span dir="ltr" className="font-bold">{rec.ref}</span></p>
+        {PAYMENT.fee && <p className="mt-1 text-sm">قيمة الرسوم: <span className="font-extrabold text-em9">{PAYMENT.fee}</span></p>}
+      </div>
+
+      <div role="radiogroup" aria-label="طريقة الدفع" className="grid gap-2 sm:grid-cols-3">
+        {Object.keys(METHODS).map((m) => (
+          <RadioCard key={m} id={'pay-' + m} name="pay-method" checked={method === m} onChange={() => { setMethod(m); setErr(''); }} title={METHODS[m]} icon={m === 'bank' ? 'bank' : m === 'knet' ? 'card' : 'cash'} />
+        ))}
+      </div>
+
+      <MethodDetails method={method} toast={toast} />
+
+      {method !== 'cash' && (
+        <div className="space-y-4 rounded-2xl border border-gold/60 p-4">
+          <Field label="رقم إيصال التحويل" hint="يكفي رقم الإيصال أو صورته">
+            <input id="pay-receipt" dir="ltr" className={inputCls + ' text-right'} value={receiptNo} onChange={(e) => setReceiptNo(e.target.value)} placeholder="مثال: TRX-123456" />
+          </Field>
+          <div>
+            <span className="mb-1.5 block text-sm font-bold text-em9">أو ارفع صورة الإيصال</span>
+            <input ref={fileRef} id="pay-proof" type="file" accept="image/*" onChange={pick} className="sr-only" />
+            <div className="flex flex-wrap items-center gap-3">
+              <Btn type="button" kind="ghost" className="flex items-center gap-2" onClick={() => fileRef.current && fileRef.current.click()}><Icon n="upload" s={18} />{busy ? 'جارٍ المعالجة…' : 'اختيار صورة'}</Btn>
+              {proof && (
+                <span className="flex items-center gap-2 text-sm">
+                  <img src={proof.data} alt="معاينة الإيصال" className="h-12 w-12 rounded-lg border border-line object-cover" />
+                  <span className="min-w-0 break-all text-mute">{proof.name}</span>
+                  <button type="button" onClick={() => { setProof(null); if (fileRef.current) fileRef.current.value = ''; }} className="text-xs font-bold text-danger underline">إزالة</button>
+                </span>
+              )}
+            </div>
+          </div>
+        </div>
+      )}
+
+      {err && <p role="alert" className="text-sm font-medium text-danger">{err}</p>}
+      <div className="flex flex-wrap gap-2">
+        <Btn type="submit" className="flex-1 py-3 text-base" disabled={busy}>{method === 'cash' ? 'تأكيد الدفع نقدًا في المقر' : 'إرسال الإيصال للتحقق'}</Btn>
+        <Btn type="button" kind="ghost" onClick={onSkip}>سأدفع لاحقًا</Btn>
+      </div>
+    </form>
+  );
+}
+
+function payNote(rec) {
+  if (rec.payStatus === 'review') return 'استلمنا إيصالك وسيتحقق منه المركز قريبًا.';
+  if (rec.payStatus === 'cash') return 'بانتظار تسليم الرسوم نقدًا في المقر: ' + ADDRESS;
+  if (rec.payStatus === 'paid') return 'تم اعتماد الدفع.';
+  return 'لم تُسجَّل عملية دفع بعد.';
+}
+
+/* =====================================================================
+   تسجيل طالب جديد (خطوتان: التسجيل ثم دفع الرسوم)
+   ===================================================================== */
+function RegisterForm({ db, setDb, toast, presetProgram, presetMosque, onCreated, goRenew }) {
+  const empty = { name: '', age: '', gender: '', phone: PHONE_PREFIX, program: presetProgram || '', mosque: presetMosque || '', level: '', shift: '', noMem: false, memFrom: '', memTo: '', reading: [], bgNotes: '', nationality: '', civilId: '', guardianName: '', relation: '', relationOther: '', guardianCivil: '', occupation: '' };
+  const [f, setF] = useState(empty);
+  const [err, setErr] = useState({});
+  const [dup, setDup] = useState(false);
+  const set = (k, v) => setF((s) => ({ ...s, [k]: v }));
+  const toggleNoMem = () => setF((s) => ({ ...s, noMem: !s.noMem, memFrom: '', memTo: '' }));
+  const toggleReading = (id) => setF((s) => {
+    let r = s.reading.includes(id) ? s.reading.filter((x) => x !== id) : [...s.reading, id];
+    if (id === 'beginner' && r.includes('beginner')) r = ['beginner'];
+    else if (id !== 'beginner') r = r.filter((x) => x !== 'beginner');
+    return { ...s, reading: r };
+  });
+
+  const submit = (e) => {
+    e.preventDefault();
+    const x = {};
+    if (f.name.trim().length < 3) x.name = 'يرجى كتابة الاسم الكامل (3 أحرف على الأقل)';
+    const age = Number(f.age);
+    if (!f.age || !(age >= 4 && age <= 80)) x.age = 'أدخل عمرًا صحيحًا بين 4 و80 سنة';
+    if (!f.gender) x.gender = 'اختر الجنس';
+    if (!validPhone(f.phone)) x.phone = 'رقم الهاتف غير صحيح، أدخل من 8 إلى 15 رقمًا';
+    if (!f.nationality.trim()) x.nationality = 'اكتب الجنسية';
+    if (!civilValid(f.civilId)) x.civilId = 'الرقم المدني للطالب يتكون من 12 رقمًا';
+    if (f.guardianName.trim().length < 3) x.guardianName = 'اكتب الاسم الكامل لولي الأمر';
+    if (!f.relation) x.relation = 'اختر صلة القرابة';
+    if (f.relation === 'غير ذلك' && f.relationOther.trim().length < 2) x.relationOther = 'حدّد صلة القرابة';
+    if (!civilValid(f.guardianCivil)) x.guardianCivil = 'الرقم المدني لولي الأمر يتكون من 12 رقمًا';
+    if (f.occupation.trim().length < 2) x.occupation = 'اكتب مهنة ولي الأمر';
+    if (!f.mosque) x.mosque = 'اختر المسجد / المركز';
+    if (!f.program) x.program = 'اختر الحلقة أو البرنامج';
+    if (!f.level) x.level = 'اختر المستوى';
+    if (!f.shift) x.shift = 'اختر فترة الدوام المناسبة';
+    if (!f.noMem && (!f.memFrom || !f.memTo)) x.mem = 'حدّد نطاق الحفظ من وإلى، أو اختر «لا يوجد حفظ سابق»';
+    if (f.reading.length === 0) x.reading = 'اختر ما يناسب مستوى الطالب في القراءة';
+    setErr(x);
+    if (Object.keys(x).length) { setDup(false); toast('يرجى مراجعة الحقول المحددة'); return; }
+    const exists = db.registrations.some((r) => (phoneKey(r.phone) === phoneKey(f.phone) && norm(r.name) === norm(f.name)) || (r.civilId && digits(r.civilId) === digits(f.civilId)));
+    if (exists) { setDup(true); return; }
+    setDup(false);
+    const rec = { id: uid('r'), ref: refNo('GH'), ...f, phone: digits(f.phone), civilId: digits(f.civilId), guardianCivil: digits(f.guardianCivil), nationality: f.nationality.trim(), guardianName: f.guardianName.trim(), occupation: f.occupation.trim(), relationOther: f.relation === 'غير ذلك' ? f.relationOther.trim() : '', name: f.name.trim(), age, bgNotes: f.bgNotes.trim(), status: 'pending', createdAt: Date.now(), renewals: 0, lastRenewal: null, renewMonth: null, payStatus: 'unpaid', payments: [] };
+    setDb((d) => ({ ...d, registrations: [rec, ...d.registrations] }));
+    toast('تم تسجيل الطالب، تابع إلى دفع الرسوم');
+    onCreated(rec);
+  };
+
+  return (
+    <form onSubmit={submit} noValidate className="grid gap-4 sm:grid-cols-2">
+      <div className="sm:col-span-2"><Steps current={1} labels={['بيانات الطالب', 'دفع الرسوم']} /></div>
+      <div className="sm:col-span-2">
+        <Field label="الاسم الكامل" error={err.name}>
+          <input id="reg-name" className={inputCls} value={f.name} onChange={(e) => set('name', e.target.value)} placeholder="مثال: عبدالله محمد العنزي" />
+        </Field>
+      </div>
+      <Field label="العمر" error={err.age}>
+        <input id="reg-age" type="number" inputMode="numeric" className={inputCls} value={f.age} onChange={(e) => set('age', e.target.value)} placeholder="مثال: 10" />
+      </Field>
+      <Field label="الجنس" error={err.gender}>
+        <select id="reg-gender" className={inputCls} value={f.gender} onChange={(e) => set('gender', e.target.value)}>
+          <option value="">اختر…</option><option>ذكر</option><option>أنثى</option>
+        </select>
+      </Field>
+      <Field label="الجنسية" error={err.nationality}>
+        <input id="reg-nationality" list="nat-list" className={inputCls} value={f.nationality} onChange={(e) => set('nationality', e.target.value)} placeholder="مثال: كويتي" />
+        <datalist id="nat-list">{NATIONALITIES.map((n) => <option key={n} value={n} />)}</datalist>
+      </Field>
+      <Field label="الرقم المدني للطالب" error={err.civilId} hint="12 رقمًا">
+        <input id="reg-civil" dir="ltr" inputMode="numeric" className={inputCls + ' text-right'} value={f.civilId} onChange={(e) => set('civilId', e.target.value)} placeholder="000000000000" />
+      </Field>
+      <div className="sm:col-span-2">
+        <Field label="اختر المسجد / المركز" error={err.mosque}>
+          <select id="reg-mosque" className={inputCls} value={f.mosque} onChange={(e) => set('mosque', e.target.value)}>
+            <option value="">اختر المسجد / المركز…</option>
+            {MOSQUES.map((m) => <option key={m.id} value={m.id}>{m.name} - {m.area}</option>)}
+          </select>
+        </Field>
+      </div>
+      <Field label="الحلقة / البرنامج" error={err.program}>
+        <select id="reg-program" className={inputCls} value={f.program} onChange={(e) => set('program', e.target.value)}>
+          <option value="">اختر الحلقة…</option>
+          {PROGRAMS.map((p) => <option key={p.id} value={p.id}>{p.name}</option>)}
+        </select>
+      </Field>
+      <Field label="المستوى" error={err.level}>
+        <select id="reg-level" className={inputCls} value={f.level} onChange={(e) => set('level', e.target.value)}>
+          <option value="">اختر المستوى…</option>
+          {db.levels.map((l) => <option key={l}>{l}</option>)}
+        </select>
+      </Field>
+
+      <div className="sm:col-span-2" role="radiogroup" aria-label="أوقات دوام الطلاب">
+        <span className="mb-1.5 block text-sm font-bold text-em9">أوقات الدوام</span>
+        <div className="grid gap-2 sm:grid-cols-2">
+          {SHIFTS.map((s) => (
+            <RadioCard key={s.id} id={'reg-shift-' + s.id} name="reg-shift" checked={f.shift === s.id} onChange={() => set('shift', s.id)} title={s.label} time={s.time} />
+          ))}
+        </div>
+        {err.shift && <p role="alert" className="mt-1 text-sm font-medium text-danger">{err.shift}</p>}
+      </div>
+
+      <fieldset className="grid gap-4 rounded-2xl border border-gold/70 bg-fog p-4 sm:col-span-2 sm:grid-cols-2 sm:p-6">
+        <legend className="px-2 font-brand text-xl font-bold text-em9">بيانات ولي الأمر</legend>
+        <div className="sm:col-span-2">
+          <Field label="الاسم الكامل لولي الأمر" error={err.guardianName}>
+            <input id="reg-guardian" className={inputCls} value={f.guardianName} onChange={(e) => set('guardianName', e.target.value)} placeholder="مثال: محمد عبدالله العنزي" />
+          </Field>
+        </div>
+        <div className={f.relation === 'غير ذلك' ? '' : 'sm:col-span-2'}>
+          <Field label="صلة القرابة" error={err.relation}>
+            <select id="reg-relation" className={inputCls} value={f.relation} onChange={(e) => set('relation', e.target.value)}>
+              <option value="">اختر…</option>
+              {RELATIONS.map((r) => <option key={r}>{r}</option>)}
+            </select>
+          </Field>
+        </div>
+        {f.relation === 'غير ذلك' && (
+          <Field label="حدّد صلة القرابة" error={err.relationOther}>
+            <input id="reg-relation-other" className={inputCls} value={f.relationOther} onChange={(e) => set('relationOther', e.target.value)} placeholder="مثال: الجد، العم، الأخ الأكبر" />
+          </Field>
+        )}
+        <Field label="رقم هاتف ولي الأمر" error={err.phone} hint="بصيغة المركز: 00965 ثم رقم الهاتف">
+          <input id="reg-phone" dir="ltr" type="tel" inputMode="tel" className={inputCls + ' text-right'} value={f.phone} onChange={(e) => set('phone', e.target.value)} placeholder="0096597307788" />
+        </Field>
+        <Field label="الرقم المدني لولي الأمر" error={err.guardianCivil} hint="12 رقمًا">
+          <input id="reg-guardian-civil" dir="ltr" inputMode="numeric" className={inputCls + ' text-right'} value={f.guardianCivil} onChange={(e) => set('guardianCivil', e.target.value)} placeholder="000000000000" />
+        </Field>
+        <div className="sm:col-span-2">
+          <Field label="مهنة ولي الأمر (الأب)" error={err.occupation}>
+            <input id="reg-occupation" className={inputCls} value={f.occupation} onChange={(e) => set('occupation', e.target.value)} placeholder="مثال: موظف، مهندس، معلم" />
+          </Field>
+        </div>
+      </fieldset>
+
+      <fieldset className="space-y-6 rounded-2xl border border-gold/70 bg-fog p-4 sm:col-span-2 sm:p-6">
+        <legend className="px-2 font-brand text-xl font-bold text-em9">مستوى الطالب ومعرفته السابقة</legend>
+        <div className="space-y-3">
+          <h3 className="text-sm font-bold text-em9">حفظ القرآن الكريم</h3>
+          <div className="grid gap-3 sm:grid-cols-2">
+            <MemSelect id="reg-mem-from" label="أحفظ من سورة / جزء:" value={f.memFrom} onChange={(v) => set('memFrom', v)} disabled={f.noMem} />
+            <MemSelect id="reg-mem-to" label="إلى سورة / جزء:" value={f.memTo} onChange={(v) => set('memTo', v)} disabled={f.noMem} />
+          </div>
+          <Check id="reg-no-mem" checked={f.noMem} onChange={toggleNoMem}>لا يوجد حفظ سابق (مبتدئ)</Check>
+          {err.mem && <p role="alert" className="text-sm font-medium text-danger">{err.mem}</p>}
+        </div>
+        <div className="space-y-3">
+          <h3 className="text-sm font-bold text-em9">معرفة القراءة واللغة العربية</h3>
+          <div className="grid gap-2 sm:grid-cols-2">
+            {READING.map((r) => (
+              <Check key={r.id} id={'reg-read-' + r.id} checked={f.reading.includes(r.id)} onChange={() => toggleReading(r.id)}>{r.label}</Check>
+            ))}
+          </div>
+          {err.reading && <p role="alert" className="text-sm font-medium text-danger">{err.reading}</p>}
+        </div>
+        <Field label="ملاحظات إضافية حول مستوى الطالب (اختياري)">
+          <textarea id="reg-bg-notes" rows="3" className={inputCls} value={f.bgNotes} onChange={(e) => set('bgNotes', e.target.value)} placeholder="مثال: درس القاعدة النورانية سابقًا ويحتاج مراجعة مخارج الحروف" />
+        </Field>
+      </fieldset>
+
+      {dup && (
+        <div role="alert" className="flex flex-wrap items-center justify-between gap-3 rounded-2xl border border-gold bg-gold1 px-4 py-3 text-sm text-goldd sm:col-span-2">
+          <span>هذا الطالب مسجّل مسبقًا بنفس الاسم والهاتف. استخدم «إعادة التسجيل» لتجديد اشتراكه دون تكرار السجل.</span>
+          <Btn type="button" kind="dark" onClick={() => goRenew(f.phone)}>الانتقال إلى إعادة التسجيل</Btn>
+        </div>
+      )}
+      <Btn type="submit" className="py-3.5 text-base sm:col-span-2">متابعة إلى دفع الرسوم</Btn>
+    </form>
+  );
+}
+
+function RegisterFlow({ db, setDb, toast, presetProgram, presetMosque, goRenew }) {
+  const [stage, setStage] = useState('form');
+  const [recId, setRecId] = useState(null);
+  const rec = db.registrations.find((r) => r.id === recId);
+  const top = () => window.scrollTo({ top: 0, behavior: 'smooth' });
+
+  if (stage === 'form' || !rec) {
+    return <RegisterForm db={db} setDb={setDb} toast={toast} presetProgram={presetProgram} presetMosque={presetMosque} goRenew={goRenew}
+      onCreated={(r) => { setRecId(r.id); setStage('pay'); top(); }} />;
+  }
+  if (stage === 'pay') {
+    return (
+      <div>
+        <Steps current={2} labels={['بيانات الطالب', 'دفع الرسوم']} />
+        <PaymentStep rec={rec} kind="new" toast={toast}
+          onSubmit={(p) => { addPayment(setDb, rec.id, p); toast(p.method === 'cash' ? 'تم تسجيل الدفع النقدي' : 'تم إرسال الإيصال'); setStage('done'); top(); }}
+          onSkip={() => { setStage('done'); top(); }} />
+      </div>
+    );
+  }
+  const rows = [
+    ['اسم الطالب', rec.name], ['العمر', rec.age + ' سنة'], ['الجنس', rec.gender], ['الجنسية', rec.nationality || '—'], ['الرقم المدني للطالب', <span dir="ltr">{rec.civilId || '—'}</span>],
+    ['ولي الأمر', (rec.guardianName || '—') + ' (' + relationText(rec) + ')'], ['مهنة ولي الأمر', rec.occupation || '—'], ['هاتف ولي الأمر', <span dir="ltr">{rec.phone}</span>],
+    ['الحلقة / البرنامج', programName(rec.program)], ['المسجد / المركز', mosqueFull(rec.mosque)], ['المستوى', rec.level], ['فترة الدوام', shiftText(SHIFTS, rec.shift)],
+    ['حفظ القرآن الكريم', memText(rec)], ['مستوى القراءة', readingLabels(rec).join('، ')],
+  ];
+  if (rec.bgNotes) rows.push(['ملاحظات', rec.bgNotes]);
+  rows.push(['حالة التسجيل', 'قيد المراجعة'], ['حالة الدفع', PAY_STATUS[rec.payStatus].label]);
+  const last = (rec.payments || [])[0];
+  if (last && last.receiptNo) rows.push(['رقم الإيصال', <span dir="ltr">{last.receiptNo}</span>]);
+  return (
+    <Receipt title="تم استلام طلب التسجيل" ref_={rec.ref} rows={rows} newLabel="تسجيل طالب آخر"
+      onNew={() => { setStage('form'); setRecId(null); top(); }}>
+      <div className="mt-4 rounded-xl border border-gold/60 px-4 py-3 text-sm">
+        <p className="font-bold text-em9">{payNote(rec)}</p>
+        {(rec.payStatus === 'unpaid') && (
+          <div className="mt-2 flex flex-wrap items-center gap-2">
+            <Btn kind="gold" className="!py-2" onClick={() => { setStage('pay'); top(); }}>إكمال الدفع الآن</Btn>
+            <span className="text-mute">أو أرسل الإيصال لاحقًا من تبويب «إعادة التسجيل».</span>
+          </div>
+        )}
+      </div>
+    </Receipt>
+  );
+}
+
+/* =====================================================================
+   إعادة التسجيل / تجديد الاشتراك الشهري
+   ===================================================================== */
+function RenewFlow({ db, setDb, toast, initialQuery, goNew }) {
+  const [stage, setStage] = useState('search'); // search | pick | confirm | pay | done
+  const [q, setQ] = useState(initialQuery || '');
+  const [matches, setMatches] = useState([]);
+  const [selId, setSelId] = useState(null);
+  const [shift, setShift] = useState('');
+  const [err, setErr] = useState('');
+  const [notFound, setNotFound] = useState(false);
+  const [mode, setMode] = useState('renewal');
+  const [mosque, setMosque] = useState('');
+  const sel = db.registrations.find((r) => r.id === selId);
+  const top = () => window.scrollTo({ top: 0, behavior: 'smooth' });
+  const thisMonth = monthKey(Date.now());
+
+  const search = (text) => {
+    const raw = String(text).trim();
+    setNotFound(false);
+    const d = digits(raw);
+    let list = [];
+    if (d.length === 12) list = db.registrations.filter((r) => digits(r.civilId) === d || digits(r.guardianCivil) === d);
+    else if (d.length >= 8) list = db.registrations.filter((r) => phoneKey(r.phone) === phoneKey(d));
+    else {
+      const nq = norm(raw);
+      if (nq.length < 3) { setErr('اكتب رقم الهاتف كاملًا أو ثلاثة أحرف على الأقل من اسم الطالب'); return; }
+      list = db.registrations.filter((r) => norm(r.name).includes(nq));
+    }
+    setErr('');
+    if (list.length === 0) { setNotFound(true); return; }
+    setMatches(list);
+    if (list.length === 1) { setSelId(list[0].id); setShift(list[0].shift); setMosque(list[0].mosque || ''); setStage('confirm'); } else setStage('pick');
+  };
+
+  useEffect(() => { if (initialQuery) search(initialQuery); /* eslint-disable-next-line */ }, []);
+
+  const choose = (r) => { setSelId(r.id); setShift(r.shift); setMosque(r.mosque || ''); setStage('confirm'); top(); };
+  const confirmRenew = () => {
+    setDb((d) => ({
+      ...d,
+      registrations: d.registrations.map((r) => r.id !== selId ? r : { ...r, shift, mosque: mosque || r.mosque || '', renewals: (r.renewals || 0) + 1, lastRenewal: Date.now(), renewMonth: thisMonth, payStatus: 'unpaid' }),
+    }));
+    toast('تم تجديد الاشتراك، تابع إلى دفع الرسوم');
+    setMode('renewal'); setStage('pay'); top();
+  };
+  const payOnly = () => { setMode('fee'); setStage('pay'); top(); };
+  const reset = () => { setStage('search'); setQ(''); setMatches([]); setSelId(null); setNotFound(false); setErr(''); top(); };
+
+  if (stage === 'search' || (stage !== 'search' && !sel && stage !== 'pick')) {
+    return (
+      <div className="mx-auto max-w-xl space-y-4">
+        <div>
+          <h3 className="font-brand text-2xl font-bold text-em9">إعادة التسجيل / تجديد الاشتراك الشهري</h3>
+          <p className="mt-1 text-sm text-mute">للطلاب المسجلين سابقًا. أدخل رقم هاتف ولي الأمر أو الرقم المدني أو اسم الطالب وسنحدّث سجله دون إنشاء سجل جديد.</p>
+        </div>
+        <form onSubmit={(e) => { e.preventDefault(); search(q); }} noValidate className="space-y-3">
+          <Field label="رقم هاتف ولي الأمر أو الرقم المدني أو اسم الطالب" error={err}>
+            <input id="renew-q" className={inputCls} value={q} onChange={(e) => setQ(e.target.value)} placeholder="مثال: 0096597307788 أو عمر الدوسري" />
+          </Field>
+          <Btn type="submit" className="w-full py-3 text-base">بحث عن الطالب</Btn>
+        </form>
+        {notFound && (
+          <div role="alert" className="rounded-2xl border border-gold bg-gold1 px-4 py-3 text-sm text-goldd">
+            <p>لم نعثر على طالب بهذه البيانات. تأكد من الرقم أو الاسم، أو سجّل الطالب كطالب جديد.</p>
+            <Btn kind="dark" className="mt-3 flex items-center gap-2" onClick={goNew}><Icon n="userplus" s={18} />تسجيل طالب جديد</Btn>
+          </div>
+        )}
+      </div>
+    );
+  }
+
+  if (stage === 'pick') {
+    return (
+      <div className="mx-auto max-w-xl space-y-3">
+        <h3 className="font-brand text-2xl font-bold text-em9">اختر الطالب</h3>
+        <p className="text-sm text-mute">وجدنا أكثر من نتيجة، اختر الطالب المطلوب.</p>
+        {matches.map((r) => (
+          <button key={r.id} onClick={() => choose(r)} className="flex w-full flex-wrap items-center justify-between gap-2 rounded-2xl border border-line bg-paper p-4 text-start transition hover:border-gold hover:shadow">
+            <span><span className="block font-extrabold">{r.name}</span><span className="text-sm text-mute">{programName(r.program)} · {r.level}</span></span>
+            <Icon n="left" s={18} className="text-em9" />
+          </button>
+        ))}
+        <Btn kind="ghost" onClick={reset}>بحث جديد</Btn>
+      </div>
+    );
+  }
+
+  if (stage === 'confirm') {
+    const renewedNow = sel.renewMonth === thisMonth;
+    const blocked = sel.status === 'rejected';
+    return (
+      <div className="rise mx-auto max-w-xl space-y-4 rounded-3xl border border-line bg-paper p-5 shadow-sm sm:p-8">
+        <div className="flex flex-wrap items-start justify-between gap-2">
+          <div className="min-w-0">
+            <h3 className="font-brand text-2xl font-bold text-em9">{sel.name}</h3>
+            <p className="text-xs text-mute">رقم المرجع <span dir="ltr" className="font-bold">{sel.ref}</span></p>
+          </div>
+          <Pill status={sel.status} />
+        </div>
+        <dl className="space-y-1 text-sm">
+          <Row k="الحلقة" v={programName(sel.program)} />
+          <Row k="المسجد / المركز" v={mosqueFull(sel.mosque)} />
+          <Row k="المستوى" v={sel.level} />
+          <Row k="فترة الدوام الحالية" v={shiftText(SHIFTS, sel.shift)} />
+          <Row k="عدد مرات التجديد" v={sel.renewals || 0} />
+          <Row k="آخر تجديد" v={fmtDate(sel.lastRenewal)} />
+          <Row k="حالة الدفع" v={<PayPill status={sel.payStatus} />} />
+        </dl>
+
+        {blocked ? (
+          <p role="alert" className="rounded-xl bg-dangerbg px-4 py-3 text-sm text-danger">لا يمكن تجديد هذا الاشتراك لأن الطلب مرفوض. تواصل مع المركز على <span dir="ltr" className="font-bold">{CENTER_PHONE}</span>.</p>
+        ) : (
+          <>
+            {!renewedNow && (
+              <Field label="المسجد / المركز لهذا الشهر">
+                <select id="renew-mosque" className={inputCls} value={mosque} onChange={(e) => setMosque(e.target.value)}>
+                  <option value="">اختر المسجد / المركز…</option>
+                  {MOSQUES.map((m) => <option key={m.id} value={m.id}>{m.name} - {m.area}</option>)}
+                </select>
+              </Field>
+            )}
+            {renewedNow
+              ? <p className="rounded-xl bg-em1 px-4 py-3 text-sm text-em9">تم تجديد اشتراك شهر {monthLabel(Date.now())} مسبقًا، فلا حاجة لتجديده مرة أخرى.</p>
+              : (
+                <div role="radiogroup" aria-label="فترة الدوام للشهر الجديد">
+                  <span className="mb-1.5 block text-sm font-bold text-em9">فترة الدوام لشهر {monthLabel(Date.now())}</span>
+                  <div className="grid gap-2 sm:grid-cols-2">
+                    {SHIFTS.map((s) => <RadioCard key={s.id} id={'renew-shift-' + s.id} name="renew-shift" checked={shift === s.id} onChange={() => setShift(s.id)} title={s.label} time={s.time} />)}
+                  </div>
+                </div>
+              )}
+            <div className="flex flex-wrap gap-2">
+              {!renewedNow && <Btn className="flex flex-1 items-center justify-center gap-2 py-3 text-base" onClick={confirmRenew}><Icon n="refresh" s={18} />تأكيد التجديد والانتقال للدفع</Btn>}
+              {sel.payStatus !== 'paid' && <Btn kind={renewedNow ? 'primary' : 'ghost'} className={renewedNow ? 'flex-1 py-3 text-base' : ''} onClick={payOnly}>إرسال إيصال الدفع</Btn>}
+            </div>
+          </>
+        )}
+        <Btn kind="ghost" onClick={reset}>بحث عن طالب آخر</Btn>
+      </div>
+    );
+  }
+
+  if (stage === 'pay') {
+    return (
+      <div>
+        <Steps current={2} labels={['تجديد الاشتراك', 'دفع الرسوم']} />
+        <PaymentStep rec={sel} kind={mode} toast={toast}
+          onSubmit={(p) => { addPayment(setDb, sel.id, p); toast(p.method === 'cash' ? 'تم تسجيل الدفع النقدي' : 'تم إرسال الإيصال'); setStage('done'); top(); }}
+          onSkip={() => { setStage('done'); top(); }} />
+      </div>
+    );
+  }
+
+  const last = (sel.payments || [])[0];
+  const rows = [
+    ['اسم الطالب', sel.name], ['الحلقة', programName(sel.program)], ['المسجد / المركز', mosqueFull(sel.mosque)], ['فترة الدوام', shiftText(SHIFTS, sel.shift)],
+    ['عدد مرات التجديد', sel.renewals || 0], ['شهر الاشتراك', sel.renewMonth ? monthLabel(sel.lastRenewal) : '—'], ['حالة الدفع', PAY_STATUS[sel.payStatus].label],
+  ];
+  if (last && last.receiptNo) rows.push(['رقم الإيصال', <span dir="ltr">{last.receiptNo}</span>]);
+  return (
+    <Receipt title={mode === 'renewal' ? 'تم تجديد الاشتراك' : 'تم استلام بيانات الدفع'} ref_={sel.ref} rows={rows} newLabel="تجديد اشتراك طالب آخر" onNew={reset}>
+      <div className="mt-4 rounded-xl border border-gold/60 px-4 py-3 text-sm font-bold text-em9">{payNote(sel)}</div>
+    </Receipt>
+  );
+}
+
+/* =====================================================================
+   نموذج التقديم للعمل كمعلم
+   ===================================================================== */
+function ApplyForm({ setDb, toast }) {
+  const empty = { name: '', gender: '', phone: PHONE_PREFIX, mosque: '', years: '', qualifications: '', shift: '', notes: '' };
+  const [f, setF] = useState(empty);
+  const [err, setErr] = useState({});
+  const [done, setDone] = useState(null);
+  const set = (k, v) => setF((s) => ({ ...s, [k]: v }));
+
+  const submit = (e) => {
+    e.preventDefault();
+    const x = {};
+    if (f.name.trim().length < 3) x.name = 'يرجى كتابة الاسم الكامل';
+    if (!f.gender) x.gender = 'اختر الجنس';
+    if (!validPhone(f.phone)) x.phone = 'رقم الهاتف غير صحيح، أدخل من 8 إلى 15 رقمًا';
+    const y = Number(f.years);
+    if (f.years === '' || !(y >= 0 && y <= 60)) x.years = 'أدخل سنوات الخبرة (0 إلى 60)';
+    if (f.qualifications.trim().length < 5) x.qualifications = 'اذكر مؤهلاتك أو إجازاتك';
+    if (!f.shift) x.shift = 'اختر فترة الدوام المناسبة لك';
+    setErr(x);
+    if (Object.keys(x).length) { toast('يرجى مراجعة الحقول المحددة'); return; }
+    const rec = { id: uid('p'), ref: refNo('GT'), ...f, phone: digits(f.phone), name: f.name.trim(), years: y, notes: f.notes.trim(), status: 'pending', createdAt: Date.now() };
+    setDb((d) => ({ ...d, applications: [rec, ...d.applications] }));
+    setDone(rec);
+    window.scrollTo({ top: 0, behavior: 'smooth' });
+    toast('تم إرسال طلب التقديم');
+  };
+
+  if (done) {
+    const rows = [['الاسم', done.name], ['الجنس', done.gender], ['الهاتف', <span dir="ltr">{done.phone}</span>], ['المسجد المفضل', done.mosque ? mosqueFull(done.mosque) : 'لا يوجد تفضيل'], ['سنوات الخبرة', done.years], ['الدوام المفضل', shiftText(TEACHER_SHIFTS, done.shift)], ['الحالة', 'قيد مراجعة الإدارة']];
+    return <Receipt title="تم استلام طلب التقديم" ref_={done.ref} rows={rows} onNew={() => { setDone(null); setF(empty); }} newLabel="تقديم طلب آخر" />;
+  }
+
+  return (
+    <form onSubmit={submit} noValidate className="grid gap-4 sm:grid-cols-2">
+      <div className="sm:col-span-2">
+        <Field label="الاسم الكامل" error={err.name}>
+          <input id="ap-name" className={inputCls} value={f.name} onChange={(e) => set('name', e.target.value)} placeholder="الاسم الثلاثي" />
+        </Field>
+      </div>
+      <Field label="الجنس" error={err.gender}>
+        <select id="ap-gender" className={inputCls} value={f.gender} onChange={(e) => set('gender', e.target.value)}>
+          <option value="">اختر…</option><option>ذكر</option><option>أنثى</option>
+        </select>
+      </Field>
+      <Field label="سنوات الخبرة" error={err.years}>
+        <input id="ap-years" type="number" inputMode="numeric" min="0" className={inputCls} value={f.years} onChange={(e) => set('years', e.target.value)} placeholder="مثال: 5" />
+      </Field>
+      <div className="sm:col-span-2">
+        <Field label="رقم الهاتف" error={err.phone} hint="بصيغة 00965 ثم رقم الهاتف">
+          <input id="ap-phone" dir="ltr" type="tel" inputMode="tel" className={inputCls + ' text-right'} value={f.phone} onChange={(e) => set('phone', e.target.value)} placeholder="0096555512345" />
+        </Field>
+      </div>
+      <div className="sm:col-span-2">
+        <Field label="المسجد / المركز المفضل (اختياري)" hint="يمكنك ترك الحقل دون اختيار، وتحدد الإدارة المسجد عند القبول">
+          <select id="ap-mosque" className={inputCls} value={f.mosque} onChange={(e) => set('mosque', e.target.value)}>
+            <option value="">لا يوجد تفضيل</option>
+            {MOSQUES.map((m) => <option key={m.id} value={m.id}>{m.name} - {m.area}</option>)}
+          </select>
+        </Field>
+      </div>
+      <div className="sm:col-span-2">
+        <Field label="المؤهلات والإجازات" error={err.qualifications}>
+          <textarea id="ap-qual" rows="3" className={inputCls} value={f.qualifications} onChange={(e) => set('qualifications', e.target.value)} placeholder="مثال: إجازة في رواية حفص، بكالوريوس شريعة" />
+        </Field>
+      </div>
+      <div className="sm:col-span-2" role="radiogroup" aria-label="أوقات دوام المعلمين">
+        <span className="mb-1.5 block text-sm font-bold text-em9">أوقات الدوام المفضلة</span>
+        <div className="grid gap-2 md:grid-cols-3">
+          {TEACHER_SHIFTS.map((s) => (
+            <RadioCard key={s.id} id={'ap-shift-' + s.id} name="ap-shift" checked={f.shift === s.id} onChange={() => set('shift', s.id)} title={s.label} time={s.time} />
+          ))}
+        </div>
+        {err.shift && <p role="alert" className="mt-1 text-sm font-medium text-danger">{err.shift}</p>}
+      </div>
+      <div className="sm:col-span-2">
+        <Field label="ملاحظات إضافية (اختياري)">
+          <textarea id="ap-notes" rows="2" className={inputCls} value={f.notes} onChange={(e) => set('notes', e.target.value)} placeholder="أي معلومات تودّ إضافتها" />
+        </Field>
+      </div>
+      <Btn type="submit" className="py-3.5 text-base sm:col-span-2">إرسال طلب التقديم</Btn>
+    </form>
+  );
+}
+
+/* =====================================================================
+   لوحة الإدارة: الإحصائيات
+   ===================================================================== */
+function BarRow({ label, sub, n, p, color }) {
+  return (
+    <div>
+      <div className="mb-1.5 flex items-start justify-between gap-3">
+        <span className="min-w-0 text-sm font-bold">{label}{sub ? <span className="block text-xs font-normal text-mute">{sub}</span> : null}</span>
+        <span className="shrink-0 text-sm font-extrabold tabular-nums">{n} <span className="font-bold text-mute">({p}%)</span></span>
+      </div>
+      <div className="h-2.5 overflow-hidden rounded-full" style={{ background: CHART.mist }} role="img" aria-label={label + ': ' + n + ' (' + p + '%)'}>
+        <div className="h-full rounded-full transition-all duration-700" style={{ width: p + '%', background: color }} />
+      </div>
+    </div>
+  );
+}
+
+function Donut({ a, b, total }) {
+  const C = 2 * Math.PI * 48;
+  const la = total ? (C * a) / total : 0;
+  const lb = total ? (C * b) / total : 0;
+  return (
+    <div className="relative h-36 w-36 shrink-0">
+      <svg viewBox="0 0 120 120" className="h-full w-full -rotate-90" aria-hidden="true">
+        <circle cx="60" cy="60" r="48" fill="none" stroke={CHART.mist} strokeWidth="14" />
+        {total > 0 && a > 0 && <circle cx="60" cy="60" r="48" fill="none" stroke={CHART.em} strokeWidth="14" strokeDasharray={la + ' ' + (C - la)} />}
+        {total > 0 && b > 0 && <circle cx="60" cy="60" r="48" fill="none" stroke={CHART.gold} strokeWidth="14" strokeDasharray={lb + ' ' + (C - lb)} strokeDashoffset={-la} />}
+      </svg>
+      <div className="absolute inset-0 flex flex-col items-center justify-center">
+        <span className="font-brand text-3xl font-bold tabular-nums">{total}</span>
+        <span className="text-xs text-mute">طالب</span>
+      </div>
+    </div>
+  );
+}
+
+function StatsAdmin({ db }) {
+  const regs = db.registrations;
+  const total = regs.length;
+  const count = (fn) => regs.filter(fn).length;
+  const pct = (n) => (total ? Math.round((n / total) * 100) : 0);
+  const split = (a, b) => { const pa = pct(a); return [pa, total && a + b === total ? 100 - pa : pct(b)]; };
+
+  const males = count((r) => r.gender === 'ذكر');
+  const females = count((r) => r.gender === 'أنثى');
+  const [mp, fp] = split(males, females);
+  const first = count((r) => r.shift === 'first');
+  const second = count((r) => r.shift === 'second');
+  const [p1, p2] = split(first, second);
+  const pending = count((r) => r.status === 'pending');
+  const approved = count((r) => r.status === 'approved');
+  const rejected = count((r) => r.status === 'rejected');
+  const noMem = count((r) => r.noMem);
+  const withMem = total - noMem;
+  const [pn, pw] = split(noMem, withMem);
+  const avgAge = total ? (regs.reduce((s, r) => s + (Number(r.age) || 0), 0) / total) : 0;
+  const progColors = [CHART.em, CHART.gold, CHART.char];
+  const payN = (s) => count((r) => r.payStatus === s);
+  const renewedNow = count((r) => r.renewMonth === monthKey(Date.now()));
+  const totalRenewals = regs.reduce((s, r) => s + (r.renewals || 0), 0);
+  const methodN = (m) => count((r) => (r.payments || [])[0] && r.payments[0].method === m);
+  const withPay = count((r) => (r.payments || []).length > 0);
+
+  return (
+    <div className="space-y-4">
+      <div className="grid gap-4 md:grid-cols-3">
+        <section className="geo-char flex flex-col justify-between gap-6 rounded-2xl p-6 text-white">
+          <h3 className="text-sm font-bold text-white/80">إجمالي الطلاب المسجلين</h3>
+          <div>
+            <div className="font-brand text-7xl font-bold leading-none tabular-nums text-gold1">{total}</div>
+            <p className="mt-3 text-sm text-white/75">{total === 0 ? 'لا يوجد طلاب مسجلون بعد' : 'متوسط العمر ' + avgAge.toFixed(1) + ' سنة'}</p>
+          </div>
+          <dl className="grid grid-cols-3 gap-2 border-t border-white/15 pt-4 text-center">
+            <div><dd className="text-xl font-extrabold tabular-nums text-gold1">{pending}</dd><dt className="text-xs text-white/70">قيد المراجعة</dt></div>
+            <div><dd className="text-xl font-extrabold tabular-nums text-gold1">{approved}</dd><dt className="text-xs text-white/70">مقبول</dt></div>
+            <div><dd className="text-xl font-extrabold tabular-nums text-gold1">{rejected}</dd><dt className="text-xs text-white/70">مرفوض</dt></div>
+          </dl>
+        </section>
+        <section className="rounded-2xl border border-line bg-paper p-5 shadow-sm md:col-span-2">
+          <h3 className="mb-4 text-sm font-bold text-em9">توزيع الطلاب حسب الجنس</h3>
+          <div className="flex flex-wrap items-center gap-6">
+            <Donut a={males} b={females} total={total} />
+            <div className="min-w-[14rem] flex-1 space-y-4">
+              <BarRow label="الذكور" n={males} p={mp} color={CHART.em} />
+              <BarRow label="الإناث" n={females} p={fp} color={CHART.gold} />
+            </div>
+          </div>
+        </section>
+      </div>
+
+      <div className="grid gap-4 md:grid-cols-3">
+        <section className="space-y-4 rounded-2xl border border-line bg-paper p-5 shadow-sm md:col-span-2">
+          <h3 className="text-sm font-bold text-em9">حالة الدفع</h3>
+          <BarRow label="مدفوع" n={payN('paid')} p={pct(payN('paid'))} color={CHART.em} />
+          <BarRow label="بانتظار التحقق من الإيصال" n={payN('review')} p={pct(payN('review'))} color={CHART.gold} />
+          <BarRow label="دفع نقدي بالمقر (بانتظار الاستلام)" n={payN('cash')} p={pct(payN('cash'))} color={CHART.char} />
+          <BarRow label="غير مدفوع" n={payN('unpaid')} p={pct(payN('unpaid'))} color={CHART.danger} />
+        </section>
+        <section className="flex flex-col gap-4 rounded-2xl border border-line bg-paper p-5 shadow-sm">
+          <h3 className="text-sm font-bold text-em9">التجديد الشهري</h3>
+          <div><div className="font-brand text-5xl font-bold tabular-nums text-em9">{renewedNow}</div><p className="text-sm text-mute">جدّدوا اشتراك {monthLabel(Date.now())}</p></div>
+          <div className="border-t border-line pt-4"><div className="font-brand text-4xl font-bold tabular-nums text-goldd">{totalRenewals}</div><p className="text-sm text-mute">إجمالي عمليات التجديد</p></div>
+        </section>
+      </div>
+
+      <section className="space-y-4 rounded-2xl border border-line bg-paper p-5 shadow-sm">
+        <h3 className="text-sm font-bold text-em9">توزيع الطلاب حسب المسجد / المركز</h3>
+        {MOSQUES.map((m) => {
+          const n = count((r) => r.mosque === m.id);
+          return <BarRow key={m.id} label={m.name} sub={m.area} n={n} p={pct(n)} color={CHART.em} />;
+        })}
+      </section>
+
+      <div className="grid gap-4 md:grid-cols-2">
+        <section className="space-y-4 rounded-2xl border border-line bg-paper p-5 shadow-sm">
+          <h3 className="text-sm font-bold text-em9">توزيع الطلاب حسب الفترة</h3>
+          <BarRow label={SHIFTS[0].label} sub={SHIFTS[0].time} n={first} p={p1} color={CHART.em} />
+          <BarRow label={SHIFTS[1].label} sub={SHIFTS[1].time} n={second} p={p2} color={CHART.char} />
+        </section>
+        <section className="space-y-4 rounded-2xl border border-line bg-paper p-5 shadow-sm">
+          <h3 className="text-sm font-bold text-em9">طرق الدفع المستخدمة (آخر عملية لكل طالب)</h3>
+          {Object.keys(METHODS).map((m) => {
+            const n = methodN(m);
+            return <BarRow key={m} label={METHODS[m]} n={n} p={withPay ? Math.round((n / withPay) * 100) : 0} color={m === 'bank' ? CHART.em : m === 'knet' ? CHART.gold : CHART.char} />;
+          })}
+        </section>
+        <section className="space-y-4 rounded-2xl border border-line bg-paper p-5 shadow-sm">
+          <h3 className="text-sm font-bold text-em9">توزيع الطلاب حسب الحلقة</h3>
+          {PROGRAMS.map((p, i) => {
+            const n = count((r) => r.program === p.id);
+            return <BarRow key={p.id} label={p.name} n={n} p={pct(n)} color={progColors[i]} />;
+          })}
+        </section>
+        <section className="space-y-4 rounded-2xl border border-line bg-paper p-5 shadow-sm">
+          <h3 className="text-sm font-bold text-em9">الحفظ السابق</h3>
+          <BarRow label="لديهم حفظ سابق" n={withMem} p={pw} color={CHART.em} />
+          <BarRow label="مبتدئون (لا يوجد حفظ سابق)" n={noMem} p={pn} color={CHART.gold} />
+        </section>
+        <section className="space-y-4 rounded-2xl border border-line bg-paper p-5 shadow-sm md:col-span-2">
+          <h3 className="text-sm font-bold text-em9">توزيع الطلاب حسب المستوى</h3>
+          {db.levels.length === 0 && <p className="text-sm text-mute">لا توجد مستويات.</p>}
+          {db.levels.map((l) => {
+            const n = count((r) => r.level === l);
+            return <BarRow key={l} label={l} n={n} p={pct(n)} color={CHART.em2} />;
+          })}
+        </section>
+      </div>
+    </div>
+  );
+}
+
+/* =====================================================================
+   لوحة الإدارة: سجل الطلاب
+   ===================================================================== */
+function ProofModal({ proof, onClose }) {
+  if (!proof) return null;
+  return (
+    <div className="fixed inset-0 z-40 flex items-center justify-center bg-char/80 p-4" role="dialog" aria-modal="true" aria-label="صورة الإيصال" onClick={onClose}>
+      <div className="relative max-h-full max-w-lg overflow-auto rounded-2xl bg-paper p-3" onClick={(e) => e.stopPropagation()}>
+        <button onClick={onClose} aria-label="إغلاق" className="absolute left-3 top-3 rounded-full bg-char p-1.5 text-white"><Icon n="close" s={16} /></button>
+        <img src={proof.src} alt="صورة إيصال الدفع" className="max-h-[80vh] w-full rounded-xl object-contain" />
+        {proof.name && <p dir="ltr" className="mt-2 break-all text-center text-xs text-mute">{proof.name}</p>}
+      </div>
+    </div>
+  );
+}
+
+function RecordsAdmin({ db, setDb, toast }) {
+  const [delId, setDelId] = useState(null);
+  const [histId, setHistId] = useState(null);
+  const [proof, setProof] = useState(null);
+  const [q, setQ] = useState('');
+  const [shift, setShift] = useState('all');
+  const [prog, setProg] = useState('all');
+  const [status, setStatus] = useState('all');
+  const [pay, setPay] = useState('all');
+  const [mos, setMos] = useState('all');
+  const [confirmClear, setConfirmClear] = useState(false);
+  const sampleCount = db.registrations.filter((r) => r.sample).length;
+  const clearSamples = () => { setDb((d) => ({ ...d, registrations: d.registrations.filter((r) => !r.sample) })); setConfirmClear(false); toast('تم حذف عينة الطلاب التجريبية'); };
+
+  const mutate = (id, fn) => setDb((d) => ({ ...d, registrations: d.registrations.map((r) => r.id === id ? fn(r) : r) }));
+  const setSt = (id, st) => { mutate(id, (x) => ({ ...x, status: st })); toast(st === 'approved' ? 'تم قبول الطالب' : 'تم رفض الطلب'); };
+  const remove = (id) => { setDb((d) => ({ ...d, registrations: d.registrations.filter((x) => x.id !== id) })); setDelId(null); toast('تم حذف السجل'); };
+  const approvePay = (r) => { mutate(r.id, (x) => ({ ...x, payStatus: 'paid', payments: (x.payments || []).map((p, i) => i === 0 ? { ...p, verified: true } : p) })); toast('تم اعتماد الدفع'); };
+  const rejectPay = (r) => { mutate(r.id, (x) => ({ ...x, payStatus: 'unpaid', payments: (x.payments || []).map((p, i) => i === 0 ? { ...p, verified: false } : p) })); toast('تم رفض الإيصال'); };
+  const cashPay = (r) => {
+    mutate(r.id, (x) => ({ ...x, payStatus: 'paid', payments: [{ id: uid('pay'), kind: 'fee', month: monthLabel(Date.now()), method: 'cash', receiptNo: '', proof: null, createdAt: Date.now(), verified: true }, ...(x.payments || [])] }));
+    toast('تم تسجيل استلام الدفع النقدي');
+  };
+
+  const nq = norm(q);
+  const list = db.registrations.filter((r) =>
+    (shift === 'all' || r.shift === shift) && (prog === 'all' || r.program === prog) && (status === 'all' || r.status === status) && (pay === 'all' || r.payStatus === pay) && (mos === 'all' || r.mosque === mos) &&
+    (!nq || norm(r.name).includes(nq) || norm(r.guardianName || '').includes(nq) || String(r.phone).includes(q.trim()) || (digits(q).length >= 4 && (digits(r.civilId).includes(digits(q)) || digits(r.guardianCivil).includes(digits(q))))));
+
+  return (
+    <div className="space-y-4">
+      <div className="flex flex-wrap items-center justify-between gap-3 rounded-2xl border border-line bg-paper p-4 text-sm">
+        <p className="min-w-0 text-mute">{sampleCount > 0 ? 'يوجد ' + sampleCount + ' من سجلات العينة التجريبية في القائمة. احذفها لتبدأ بتسجيلات الطلاب الحقيقية.' : 'لا توجد سجلات تجريبية. القائمة تحتوي تسجيلات حقيقية فقط.'}</p>
+        {confirmClear ? (
+          <span className="flex flex-wrap items-center gap-2">
+            <span className="font-bold text-danger">سيُحذف {sampleCount} سجل تجريبي نهائيًا. هل أنت متأكد؟</span>
+            <Btn kind="danger" onClick={clearSamples}>نعم، احذف العينة</Btn>
+            <Btn kind="ghost" onClick={() => setConfirmClear(false)}>إلغاء</Btn>
+          </span>
+        ) : <Btn kind="danger" disabled={sampleCount === 0} onClick={() => setConfirmClear(true)}>حذف عينة الطلاب التجريبية وإفراغ القائمة</Btn>}
+      </div>
+
+      <div className="grid gap-2 sm:grid-cols-2 lg:grid-cols-3">
+        <input aria-label="بحث بالاسم أو الهاتف أو الرقم المدني" className={inputCls + ' !py-2.5'} placeholder="بحث بالاسم أو الهاتف أو الرقم المدني" value={q} onChange={(e) => setQ(e.target.value)} />
+        <select aria-label="تصفية حسب الفترة" className={inputCls + ' !py-2.5'} value={shift} onChange={(e) => setShift(e.target.value)}>
+          <option value="all">كل الفترات</option>{SHIFTS.map((s) => <option key={s.id} value={s.id}>{s.label}</option>)}
+        </select>
+        <select aria-label="تصفية حسب الحلقة" className={inputCls + ' !py-2.5'} value={prog} onChange={(e) => setProg(e.target.value)}>
+          <option value="all">كل الحلقات</option>{PROGRAMS.map((p) => <option key={p.id} value={p.id}>{p.name}</option>)}
+        </select>
+        <select aria-label="تصفية حسب حالة الطلب" className={inputCls + ' !py-2.5'} value={status} onChange={(e) => setStatus(e.target.value)}>
+          <option value="all">كل حالات الطلب</option>{Object.keys(STATUS).map((k) => <option key={k} value={k}>{STATUS[k].label}</option>)}
+        </select>
+        <select aria-label="تصفية حسب المسجد" className={inputCls + ' !py-2.5'} value={mos} onChange={(e) => setMos(e.target.value)}>
+          <option value="all">كل المساجد</option>{MOSQUES.map((m) => <option key={m.id} value={m.id}>{m.name}</option>)}
+        </select>
+        <select aria-label="تصفية حسب حالة الدفع" className={inputCls + ' !py-2.5'} value={pay} onChange={(e) => setPay(e.target.value)}>
+          <option value="all">كل حالات الدفع</option>{Object.keys(PAY_STATUS).map((k) => <option key={k} value={k}>{PAY_STATUS[k].label}</option>)}
+        </select>
+      </div>
+      <p className="text-sm text-mute">يعرض {list.length} من {db.registrations.length} طالبًا</p>
+      {list.length === 0 ? <Empty text="لا توجد تسجيلات مطابقة." /> : (
+        <div className="grid gap-4 lg:grid-cols-2">
+          {list.map((r) => {
+            const labels = readingLabels(r);
+            const pays = r.payments || [];
+            const last = pays[0];
+            return (
+              <article key={r.id} className="min-w-0 rounded-2xl border border-line bg-paper p-5 shadow-sm">
+                <div className="mb-3 flex flex-wrap items-start justify-between gap-2">
+                  <div className="min-w-0">
+                    <h4 className="text-lg font-extrabold">{r.name}</h4>
+                    <p className="text-xs text-mute">{r.ref ? <span dir="ltr">{r.ref}</span> : null}{r.ref ? ' · ' : ''}{fmtDate(r.createdAt)}</p>
+                  </div>
+                  <Pill status={r.status} />
+                </div>
+                <dl className="space-y-1 text-sm">
+                  <Row k="العمر" v={r.age + ' سنة · ' + r.gender} />
+                  <Row k="الجنسية" v={r.nationality || '—'} />
+                  <Row k="الرقم المدني" v={<span dir="ltr">{r.civilId || '—'}</span>} />
+                  <Row k="الحلقة" v={programName(r.program)} />
+                  <Row k="المسجد / المركز" v={mosqueFull(r.mosque)} />
+                  <Row k="المستوى" v={r.level} />
+                  <Row k="فترة الدوام" v={shiftText(SHIFTS, r.shift)} />
+                </dl>
+
+                <div className="mt-4 space-y-1 rounded-xl border border-line p-4">
+                  <h5 className="mb-1 font-brand text-base font-bold text-em9">بيانات ولي الأمر</h5>
+                  <dl className="space-y-1 text-sm">
+                    <Row k="الاسم" v={r.guardianName || '—'} />
+                    <Row k="صلة القرابة" v={relationText(r)} />
+                    <Row k="الهاتف" v={<span dir="ltr">{r.phone}</span>} />
+                    <Row k="الرقم المدني" v={<span dir="ltr">{r.guardianCivil || '—'}</span>} />
+                    <Row k="المهنة" v={r.occupation || '—'} />
+                  </dl>
+                </div>
+
+                <div className="mt-3 space-y-3 rounded-xl bg-fog p-4">
+                  <h5 className="font-brand text-base font-bold text-em9">مستوى الطالب ومعرفته السابقة</h5>
+                  <div>
+                    <span className="text-xs text-mute">حفظ القرآن الكريم</span>
+                    <p className={'text-sm font-extrabold ' + (r.noMem ? 'text-mute' : 'text-em9')}>{memText(r)}</p>
+                  </div>
+                  <div>
+                    <span className="text-xs text-mute">القراءة واللغة العربية</span>
+                    {labels.length ? (
+                      <ul className="mt-1 flex flex-wrap gap-1.5">
+                        {labels.map((l) => <li key={l} className="rounded-full bg-em1 px-3 py-1 text-xs font-bold text-em9">{l}</li>)}
+                      </ul>
+                    ) : <p className="text-sm text-mute">لم يُحدَّد</p>}
+                  </div>
+                  {r.bgNotes && (
+                    <div>
+                      <span className="text-xs text-mute">ملاحظات</span>
+                      <p className="break-words text-sm">{r.bgNotes}</p>
+                    </div>
+                  )}
+                </div>
+
+                <div className="mt-3 space-y-2 rounded-xl border border-gold/60 p-4">
+                  <div className="flex flex-wrap items-center justify-between gap-2">
+                    <h5 className="font-brand text-base font-bold text-em9">الرسوم والتجديد</h5>
+                    <PayPill status={r.payStatus} />
+                  </div>
+                  <dl className="space-y-1 text-sm">
+                    <Row k="عدد مرات التجديد" v={r.renewals || 0} />
+                    <Row k="آخر تجديد" v={fmtDate(r.lastRenewal)} />
+                    <Row k="طريقة الدفع" v={last ? METHODS[last.method] : '—'} />
+                    <Row k="رقم الإيصال" v={last && last.receiptNo ? <span dir="ltr">{last.receiptNo}</span> : '—'} />
+                  </dl>
+                  <div className="flex flex-wrap gap-2">
+                    {last && last.proof && <Btn kind="ghost" className="!px-3 !py-1.5" onClick={() => setProof({ src: last.proof, name: last.proofName })}>عرض صورة الإيصال</Btn>}
+                    {(r.payStatus === 'review' || r.payStatus === 'cash') && <Btn className="!px-3 !py-1.5" onClick={() => approvePay(r)}>{r.payStatus === 'cash' ? 'تأكيد استلام النقد' : 'اعتماد الدفع'}</Btn>}
+                    {r.payStatus === 'review' && <Btn kind="danger" className="!px-3 !py-1.5" onClick={() => rejectPay(r)}>رفض الإيصال</Btn>}
+                    {r.payStatus === 'unpaid' && <Btn kind="gold" className="!px-3 !py-1.5" onClick={() => cashPay(r)}>تسجيل دفع نقدي مستلم</Btn>}
+                    {pays.length > 0 && <Btn kind="ghost" className="!px-3 !py-1.5" onClick={() => setHistId(histId === r.id ? null : r.id)}>{histId === r.id ? 'إخفاء السجل' : 'سجل الدفعات (' + pays.length + ')'}</Btn>}
+                  </div>
+                  {histId === r.id && (
+                    <ul className="divide-y divide-line rounded-lg bg-fog px-3 text-sm">
+                      {pays.map((p) => (
+                        <li key={p.id} className="flex flex-wrap items-center justify-between gap-x-3 gap-y-0.5 py-2">
+                          <span className="font-bold">{KINDS[p.kind] || 'رسوم'} · {p.month}</span>
+                          <span className="text-mute">{METHODS[p.method]}{p.receiptNo ? ' · ' : ''}{p.receiptNo ? <span dir="ltr">{p.receiptNo}</span> : null}</span>
+                          <span className={'text-xs font-bold ' + (p.verified === true ? 'text-em9' : p.verified === false ? 'text-danger' : 'text-goldd')}>{p.verified === true ? 'معتمد' : p.verified === false ? 'مرفوض' : 'بانتظار المراجعة'} · {fmtDate(p.createdAt)}</span>
+                        </li>
+                      ))}
+                    </ul>
+                  )}
+                </div>
+
+                <div className="mt-4 flex flex-wrap gap-2">
+                  {r.status !== 'approved' && <Btn onClick={() => setSt(r.id, 'approved')}>قبول</Btn>}
+                  {r.status !== 'rejected' && <Btn kind="ghost" onClick={() => setSt(r.id, 'rejected')}>رفض</Btn>}
+                  {delId === r.id ? <Btn kind="danger" onClick={() => remove(r.id)}>تأكيد الحذف</Btn> : <Btn kind="danger" onClick={() => setDelId(r.id)}>حذف</Btn>}
+                </div>
+              </article>
+            );
+          })}
+        </div>
+      )}
+      <ProofModal proof={proof} onClose={() => setProof(null)} />
+    </div>
+  );
+}
+
+/* =====================================================================
+   لوحة الإدارة: طلبات التوظيف، المعلمون، المستويات
+   ===================================================================== */
+function ApplicationsAdmin({ db, setDb, toast }) {
+  if (!db.applications.length) return <Empty text="لا توجد طلبات توظيف حتى الآن." />;
+  return (
+    <div className="space-y-3">
+      <p className="text-sm text-mute">عند القبول اختر الدور (معلم أو مشرف) والمسجد الذي سيُعيَّن فيه، ويُضاف المتقدم تلقائيًا إلى قائمة الفريق.</p>
+      {db.applications.map((a) => <AppCard key={a.id} a={a} db={db} setDb={setDb} toast={toast} />)}
+    </div>
+  );
+}
+
+function AppCard({ a, db, setDb, toast }) {
+  const [mosque, setMosque] = useState(a.mosque || '');
+  const [title, setTitle] = useState('');
+  const female = a.gender === 'أنثى';
+  const approve = (role) => {
+    if (!mosque) { toast('اختر المسجد الذي سيُعيَّن فيه'); return; }
+    if (role === 'supervisor' && slotHolder(db, mosque, a.gender)) { toast('خانة ' + (female ? 'مشرفة النساء' : 'مشرف الرجال') + ' في هذا المسجد مشغولة'); return; }
+    const t = title.trim();
+    const staff = { id: uid('t'), sourceId: a.id, name: a.name, gender: a.gender, phone: a.phone, shift: a.shift, bio: a.qualifications, role, mosque, title: t };
+    setDb((d) => ({
+      ...d,
+      teachers: [...d.teachers.filter((x) => x.sourceId !== a.id), staff],
+      applications: d.applications.map((x) => x.id === a.id ? { ...x, status: 'approved', assignedRole: role, assignedMosque: mosque, assignedTitle: t } : x),
+    }));
+    toast('تم القبول: ' + roleLabel(staff) + ' في ' + mosqueName(mosque));
+  };
+  const reject = () => {
+    setDb((d) => ({ ...d, applications: d.applications.map((x) => x.id === a.id ? { ...x, status: 'rejected' } : x) }));
+    toast('تم رفض الطلب');
+  };
+  const undo = () => {
+    setDb((d) => ({
+      ...d,
+      teachers: d.teachers.filter((x) => x.sourceId !== a.id),
+      applications: d.applications.map((x) => x.id === a.id ? { ...x, status: 'pending', assignedRole: null, assignedMosque: null, assignedTitle: '' } : x),
+    }));
+    toast('أُعيد الطلب إلى المراجعة');
+  };
+
+  return (
+    <article className="rounded-2xl border border-line bg-paper p-5 shadow-sm">
+      <div className="mb-3 flex flex-wrap items-start justify-between gap-2">
+        <div className="min-w-0">
+          <h4 className="text-lg font-extrabold">{a.name}</h4>
+          <p className="text-xs text-mute">{a.ref ? <span dir="ltr">{a.ref}</span> : null}{a.ref ? ' · ' : ''}{fmtDate(a.createdAt)}</p>
+        </div>
+        <Pill status={a.status} />
+      </div>
+      <dl className="grid gap-x-6 gap-y-1 text-sm sm:grid-cols-2">
+        <Row k="الجنس" v={a.gender} /><Row k="الخبرة" v={a.years + ' سنة'} />
+        <Row k="الهاتف" v={<span dir="ltr">{a.phone}</span>} /><Row k="الدوام" v={shiftText(TEACHER_SHIFTS, a.shift)} />
+        <Row k="المسجد المفضل" v={a.mosque ? mosqueFull(a.mosque) : 'لا يوجد تفضيل'} />
+        <Row k="المؤهلات" v={a.qualifications} />
+        {a.notes && <Row k="ملاحظات" v={a.notes} />}
+      </dl>
+
+      {a.status === 'approved' ? (
+        <div className="mt-4 rounded-xl bg-em1 p-4 text-sm text-em9">
+          <p className="font-extrabold">تم القبول: {roleLabel({ role: a.assignedRole, gender: a.gender, title: a.assignedTitle })}</p>
+          <p className="mt-0.5">المسجد: {mosqueFull(a.assignedMosque)}</p>
+          <Btn kind="ghost" className="mt-3 !py-1.5" onClick={undo}>إلغاء القبول وإعادته للمراجعة</Btn>
+        </div>
+      ) : (
+        <div className="mt-4 space-y-3 rounded-xl bg-fog p-4">
+          <div className="grid gap-3 sm:grid-cols-2">
+            <Field label="المسجد الذي سيُعيَّن فيه">
+              <select id={'asg-mosque-' + a.id} className={inputCls} value={mosque} onChange={(e) => setMosque(e.target.value)}>
+                <option value="">اختر المسجد…</option>
+                {MOSQUES.map((m) => <option key={m.id} value={m.id}>{m.name} - {m.area}</option>)}
+              </select>
+            </Field>
+            <Field label="مسمى الدور (اختياري)" hint="اتركه فارغًا لاستخدام المسمى الافتراضي">
+              <input id={'asg-title-' + a.id} className={inputCls} value={title} onChange={(e) => setTitle(e.target.value)} placeholder={female ? 'مثال: معلمة حلقة الكتاب' : 'مثال: معلم الحلقة النموذجية'} />
+            </Field>
+          </div>
+          <div className="flex flex-wrap gap-2">
+            <Btn onClick={() => approve('teacher')}>{female ? 'قبول كمعلمة' : 'قبول كمعلم'}</Btn>
+            <Btn kind="gold" onClick={() => approve('supervisor')}>{female ? 'قبول كمشرفة' : 'قبول كمشرف'}</Btn>
+            {a.status !== 'rejected' && <Btn kind="danger" onClick={reject}>رفض</Btn>}
+          </div>
+        </div>
+      )}
+    </article>
+  );
+}
+
+function TeachersAdmin({ db, setDb, toast }) {
+  const empty = { name: '', gender: '', phone: PHONE_PREFIX, role: 'teacher', mosque: '', shift: '', bio: '' };
+  const [f, setF] = useState(empty);
+  const [editId, setEditId] = useState(null);
+  const [delId, setDelId] = useState(null);
+  const [err, setErr] = useState('');
+
+  const save = (e) => {
+    e.preventDefault();
+    if (f.name.trim().length < 3 || !f.gender || !f.mosque) { setErr('أكمل الاسم والجنس والمسجد'); return; }
+    if (f.phone && f.phone !== PHONE_PREFIX && !validPhone(f.phone)) { setErr('رقم الهاتف غير صحيح'); return; }
+    if (f.role === 'supervisor' && slotHolder(db, f.mosque, f.gender, editId)) { setErr('خانة ' + (f.gender === 'أنثى' ? 'مشرفة النساء' : 'مشرف الرجال') + ' في هذا المسجد مشغولة'); return; }
+    setErr('');
+    if (editId) {
+      setDb((d) => ({ ...d, teachers: d.teachers.map((t) => t.id === editId ? { ...t, ...f, name: f.name.trim() } : t) }));
+      toast('تم تحديث بيانات العضو');
+    } else {
+      setDb((d) => ({ ...d, teachers: [...d.teachers, { id: uid('t'), ...f, name: f.name.trim() }] }));
+      toast('تمت إضافة العضو');
+    }
+    setF(empty); setEditId(null);
+  };
+  const remove = (id) => { setDb((d) => ({ ...d, teachers: d.teachers.filter((t) => t.id !== id) })); setDelId(null); toast('تم حذف العضو'); };
+
+  return (
+    <div className="grid gap-5 lg:grid-cols-[minmax(0,2fr)_minmax(0,3fr)]">
+      <form onSubmit={save} noValidate className="h-fit space-y-3 rounded-2xl border border-line bg-paper p-5 shadow-sm">
+        <h3 className="font-brand text-xl font-bold text-em9">{editId ? 'تعديل عضو' : 'إضافة معلم أو مشرف'}</h3>
+        <Field label="الاسم"><input id="tc-name" className={inputCls} value={f.name} onChange={(e) => setF({ ...f, name: e.target.value })} /></Field>
+        <div className="grid grid-cols-2 gap-3">
+          <Field label="الجنس">
+            <select id="tc-gender" className={inputCls} value={f.gender} onChange={(e) => setF({ ...f, gender: e.target.value })}>
+              <option value="">اختر…</option><option>ذكر</option><option>أنثى</option>
+            </select>
+          </Field>
+          <Field label="الدور">
+            <select id="tc-role" className={inputCls} value={f.role} onChange={(e) => setF({ ...f, role: e.target.value })}>
+              <option value="teacher">معلم / معلمة</option><option value="supervisor">مشرف / مشرفة</option>
+            </select>
+          </Field>
+        </div>
+        <Field label="المسجد">
+          <select id="tc-mosque" className={inputCls} value={f.mosque} onChange={(e) => setF({ ...f, mosque: e.target.value })}>
+            <option value="">اختر المسجد…</option>
+            {MOSQUES.map((m) => <option key={m.id} value={m.id}>{m.name} - {m.area}</option>)}
+          </select>
+        </Field>
+        <Field label="الهاتف"><input id="tc-phone" dir="ltr" type="tel" className={inputCls + ' text-right'} value={f.phone} onChange={(e) => setF({ ...f, phone: e.target.value })} /></Field>
+        <Field label="الدوام">
+          <select id="tc-shift" className={inputCls} value={f.shift} onChange={(e) => setF({ ...f, shift: e.target.value })}>
+            <option value="">غير محدد</option>
+            {TEACHER_SHIFTS.map((s) => <option key={s.id} value={s.id}>{s.label}</option>)}
+          </select>
+        </Field>
+        <Field label="نبذة"><textarea id="tc-bio" rows="2" className={inputCls} value={f.bio} onChange={(e) => setF({ ...f, bio: e.target.value })} /></Field>
+        {err && <p role="alert" className="text-sm font-medium text-danger">{err}</p>}
+        <div className="flex gap-2">
+          <Btn type="submit" className="flex-1">{editId ? 'حفظ التعديل' : 'إضافة'}</Btn>
+          {editId && <Btn kind="ghost" type="button" onClick={() => { setEditId(null); setF(empty); setErr(''); }}>إلغاء</Btn>}
+        </div>
+      </form>
+      <div className="min-w-0 space-y-3">
+        {db.teachers.length === 0 && <Empty text="لا يوجد معلمون أو مشرفون." />}
+        {db.teachers.map((t) => (
+          <article key={t.id} className="rounded-2xl border border-line bg-paper p-5 shadow-sm">
+            <div className="flex flex-wrap items-start justify-between gap-2">
+              <div className="min-w-0">
+                <h4 className="text-base font-extrabold">{t.name}</h4>
+                <p className="mt-0.5 flex flex-wrap items-center gap-2 text-sm">
+                  <span className={'rounded-full px-3 py-0.5 text-xs font-bold ' + (t.role === 'supervisor' ? 'bg-gold1 text-goldd' : 'bg-em1 text-em9')}>{roleLabel(t)}</span>
+                  <span className="font-bold text-em9">{t.mosque ? mosqueName(t.mosque) : 'بدون مسجد'}</span>
+                </p>
+                <p className="mt-1 text-sm text-mute">{t.gender}{t.phone ? ' · ' : ''}{t.phone && <span dir="ltr">{t.phone}</span>}{' · '}{shiftText(TEACHER_SHIFTS, t.shift)}</p>
+                {t.bio && <p className="mt-1 break-words text-sm">{t.bio}</p>}
+              </div>
+              <div className="flex gap-1.5">
+                <Btn kind="ghost" className="!px-3 !py-1.5" onClick={() => { setEditId(t.id); setF({ name: t.name, gender: t.gender, phone: t.phone || PHONE_PREFIX, role: t.role || 'teacher', mosque: t.mosque || '', shift: t.shift || '', bio: t.bio || '' }); window.scrollTo({ top: 0, behavior: 'smooth' }); }}>تعديل</Btn>
+                {delId === t.id
+                  ? <Btn kind="danger" className="!px-3 !py-1.5" onClick={() => remove(t.id)}>تأكيد الحذف</Btn>
+                  : <Btn kind="danger" className="!px-3 !py-1.5" onClick={() => setDelId(t.id)}>حذف</Btn>}
+              </div>
+            </div>
+          </article>
+        ))}
+      </div>
+    </div>
+  );
+}
+
+function SupervisorSlot({ db, setDb, toast, mosque, gender }) {
+  const holder = slotHolder(db, mosque.id, gender);
+  const [sel, setSel] = useState('');
+  const [name, setName] = useState('');
+  const [phone, setPhone] = useState(PHONE_PREFIX);
+  const label = gender === 'ذكر' ? 'مشرف الرجال' : 'مشرفة النساء';
+  const candidates = db.teachers.filter((t) => t.gender === gender && t.role !== 'supervisor');
+
+  const assign = () => {
+    if (!sel) { toast('اختر العضو أولًا'); return; }
+    setDb((d) => ({ ...d, teachers: d.teachers.map((t) => t.id === sel ? { ...t, role: 'supervisor', mosque: mosque.id } : t) }));
+    setSel(''); toast('تم التعيين في ' + mosque.name);
+  };
+  const addNew = () => {
+    if (name.trim().length < 3) { toast('اكتب اسمًا صحيحًا'); return; }
+    if (phone !== PHONE_PREFIX && !validPhone(phone)) { toast('رقم الهاتف غير صحيح'); return; }
+    setDb((d) => ({ ...d, teachers: [...d.teachers, { id: uid('t'), name: name.trim(), gender, phone, role: 'supervisor', mosque: mosque.id, shift: '', bio: '' }] }));
+    setName(''); setPhone(PHONE_PREFIX); toast('تم تعيين ' + label);
+  };
+  const vacate = () => {
+    setDb((d) => ({ ...d, teachers: d.teachers.map((t) => t.id === holder.id ? { ...t, role: 'teacher' } : t) }));
+    toast('تم إخلاء الخانة');
+  };
+
+  return (
+    <div className="min-w-0 rounded-xl bg-fog p-4">
+      <h5 className="mb-2 text-sm font-extrabold text-em9">{label}</h5>
+      {holder ? (
+        <div className="space-y-2">
+          <p className="text-base font-extrabold">{holder.name}</p>
+          <p className="text-sm text-mute">{roleLabel(holder)}{holder.phone ? ' · ' : ''}{holder.phone && <span dir="ltr">{holder.phone}</span>}</p>
+          <Btn kind="danger" className="!px-3 !py-1.5" onClick={vacate}>إخلاء الخانة</Btn>
+        </div>
+      ) : (
+        <div className="space-y-3">
+          <p className="rounded-lg bg-gold1 px-3 py-1.5 text-xs font-bold text-goldd">الخانة شاغرة</p>
+          {candidates.length > 0 && (
+            <div className="flex gap-2">
+              <select aria-label={'تعيين من الفريق: ' + label + ' - ' + mosque.name} className={inputCls + ' !py-2'} value={sel} onChange={(e) => setSel(e.target.value)}>
+                <option value="">تعيين من الفريق…</option>
+                {candidates.map((t) => <option key={t.id} value={t.id}>{t.name}</option>)}
+              </select>
+              <Btn className="!px-4" onClick={assign}>تعيين</Btn>
+            </div>
+          )}
+          <div className="space-y-2">
+            <input aria-label={'اسم ' + label + ' الجديد - ' + mosque.name} className={inputCls + ' !py-2'} placeholder="أو أضف اسمًا جديدًا" value={name} onChange={(e) => setName(e.target.value)} />
+            <div className="flex gap-2">
+              <input aria-label={'هاتف ' + label + ' - ' + mosque.name} dir="ltr" type="tel" className={inputCls + ' !py-2 text-right'} value={phone} onChange={(e) => setPhone(e.target.value)} />
+              <Btn kind="gold" className="shrink-0 !px-4" onClick={addNew}>إضافة</Btn>
+            </div>
+          </div>
+        </div>
+      )}
+    </div>
+  );
+}
+
+function SupervisorsAdmin({ db, setDb, toast }) {
+  const filled = MOSQUES.reduce((n, m) => n + (slotHolder(db, m.id, 'ذكر') ? 1 : 0) + (slotHolder(db, m.id, 'أنثى') ? 1 : 0), 0);
+  return (
+    <div className="space-y-4">
+      <p className="text-sm text-mute">لكل مسجد خانة لمشرف الرجال وخانة لمشرفة النساء. الخانات المشغولة {filled} من {MOSQUES.length * 2}.</p>
+      {MOSQUES.map((m) => {
+        const students = db.registrations.filter((r) => r.mosque === m.id).length;
+        const team = db.teachers.filter((t) => t.mosque === m.id && t.role !== 'supervisor').length;
+        return (
+          <section key={m.id} className="rounded-2xl border border-line bg-paper p-5 shadow-sm">
+            <div className="mb-3 flex flex-wrap items-start justify-between gap-2">
+              <div>
+                <h3 className="font-brand text-xl font-bold text-em9">{m.name}</h3>
+                <p className="text-sm font-bold text-goldd">{m.area}</p>
+              </div>
+              <p className="text-sm text-mute">{students} طالب · {team} معلم</p>
+            </div>
+            <div className="grid gap-3 md:grid-cols-2">
+              <SupervisorSlot db={db} setDb={setDb} toast={toast} mosque={m} gender="ذكر" />
+              <SupervisorSlot db={db} setDb={setDb} toast={toast} mosque={m} gender="أنثى" />
+            </div>
+          </section>
+        );
+      })}
+    </div>
+  );
+}
+
+function LevelsAdmin({ db, setDb, toast }) {
+  const [draft, setDraft] = useState('');
+  const [editing, setEditing] = useState(null);
+  const [delIdx, setDelIdx] = useState(null);
+  const update = (list) => setDb((d) => ({ ...d, levels: list }));
+  const add = () => {
+    const v = draft.trim();
+    if (!v) return;
+    if (db.levels.includes(v)) { toast('هذا المستوى موجود مسبقًا'); return; }
+    update([...db.levels, v]); setDraft(''); toast('تمت إضافة المستوى');
+  };
+  const saveEdit = () => {
+    const v = editing.value.trim();
+    if (!v) return;
+    const old = db.levels[editing.idx];
+    const list = db.levels.slice(); list[editing.idx] = v;
+    setDb((d) => ({ ...d, levels: list, registrations: d.registrations.map((r) => r.level === old ? { ...r, level: v } : r) }));
+    setEditing(null); toast('تم تعديل المستوى');
+  };
+  const remove = (idx) => { update(db.levels.filter((_, i) => i !== idx)); setDelIdx(null); toast('تم حذف المستوى'); };
+
+  return (
+    <section className="rounded-2xl border border-line bg-paper p-5 shadow-sm sm:p-6">
+      <h3 className="font-brand text-xl font-bold text-em9">مستويات المركز</h3>
+      <p className="mb-4 text-sm text-mute">تظهر هذه المستويات مباشرة في قائمة المستوى داخل نموذج تسجيل الطالب. تعديل اسم المستوى يحدّث سجلات الطلاب المرتبطة به.</p>
+      <ul className="grid gap-2 md:grid-cols-2">
+        {db.levels.map((l, i) => {
+          const isEd = editing && editing.idx === i;
+          return (
+            <li key={i} className="min-w-0 rounded-xl bg-fog px-3 py-2.5">
+              {isEd ? (
+                <div className="flex flex-col gap-2">
+                  <input aria-label="اسم المستوى" className={inputCls + ' !py-2'} value={editing.value} onChange={(e) => setEditing({ ...editing, value: e.target.value })} onKeyDown={(e) => e.key === 'Enter' && saveEdit()} />
+                  <div className="flex gap-2"><Btn onClick={saveEdit} className="!py-1.5">حفظ</Btn><Btn kind="ghost" onClick={() => setEditing(null)} className="!py-1.5">إلغاء</Btn></div>
+                </div>
+              ) : (
+                <div className="flex flex-wrap items-center justify-between gap-2">
+                  <span className="min-w-0 break-words text-sm font-medium">{l}</span>
+                  <span className="flex gap-1.5">
+                    <Btn kind="ghost" className="!px-3 !py-1.5" onClick={() => setEditing({ idx: i, value: l })}>تعديل</Btn>
+                    {delIdx === i
+                      ? <Btn kind="danger" className="!px-3 !py-1.5" onClick={() => remove(i)}>تأكيد الحذف</Btn>
+                      : <Btn kind="danger" className="!px-3 !py-1.5" onClick={() => setDelIdx(i)}>حذف</Btn>}
+                  </span>
+                </div>
+              )}
+            </li>
+          );
+        })}
+        {db.levels.length === 0 && <li className="text-sm text-mute">لا توجد مستويات، أضف أول مستوى.</li>}
+      </ul>
+      <div className="mt-4 flex gap-2">
+        <input aria-label="مستوى جديد" className={inputCls + ' !py-2.5'} placeholder="اسم مستوى جديد" value={draft} onChange={(e) => setDraft(e.target.value)} onKeyDown={(e) => e.key === 'Enter' && add()} />
+        <Btn kind="gold" onClick={add}>إضافة</Btn>
+      </div>
+    </section>
+  );
+}
+
+function AdminPanel({ db, setDb, toast, onLogout }) {
+  const [tab, setTab] = useState('stats');
+  const pendingApps = db.applications.filter((a) => a.status === 'pending').length;
+  const pendingRec = db.registrations.filter((a) => a.status === 'pending' || a.payStatus === 'review' || a.payStatus === 'cash').length;
+  const tabs = [
+    { id: 'stats', label: 'إحصائيات الطلاب' },
+    { id: 'records', label: 'سجل الطلاب المسجلين', count: pendingRec },
+    { id: 'apps', label: 'طلبات توظيف المعلمين', count: pendingApps },
+    { id: 'teachers', label: 'إدارة المعلمين' },
+    { id: 'supervisors', label: 'إدارة مشرفي المساجد' },
+    { id: 'levels', label: 'إدارة المستويات' },
+  ];
+  return (
+    <div className="rise space-y-5">
+      <div className="flex flex-wrap items-end justify-between gap-3">
+        <div>
+          <h2 className="font-brand text-3xl font-bold text-em9">لوحة الإدارة</h2>
+          <div className="mt-2 h-px w-16 bg-gold" />
+          <p className="mt-2 text-sm text-mute">الأرقام الذهبية تعني عناصر بانتظار قرارك: طلبات جديدة أو إيصالات للمراجعة.</p>
+        </div>
+        <Btn kind="ghost" onClick={onLogout}>تسجيل الخروج</Btn>
+      </div>
+      <Tabs tabs={tabs} value={tab} onChange={setTab} label="أقسام لوحة الإدارة" />
+      <div>
+        {tab === 'stats' && <StatsAdmin db={db} />}
+        {tab === 'records' && <RecordsAdmin db={db} setDb={setDb} toast={toast} />}
+        {tab === 'apps' && <ApplicationsAdmin db={db} setDb={setDb} toast={toast} />}
+        {tab === 'teachers' && <TeachersAdmin db={db} setDb={setDb} toast={toast} />}
+        {tab === 'supervisors' && <SupervisorsAdmin db={db} setDb={setDb} toast={toast} />}
+        {tab === 'levels' && <LevelsAdmin db={db} setDb={setDb} toast={toast} />}
+      </div>
+      <p className="rounded-2xl border border-line bg-paper p-4 text-sm text-mute">تُحفظ البيانات في متصفح هذا الجهاز (localStorage) وتبقى بعد تحديث الصفحة.</p>
+    </div>
+  );
+}
+
+function AdminLogin({ onSuccess, onCancel }) {
+  const [pin, setPin] = useState('');
+  const [bad, setBad] = useState(false);
+  const go = (e) => {
+    e.preventDefault();
+    if (pin === ADMIN_PIN) onSuccess(); else { setBad(true); setPin(''); }
+  };
+  return (
+    <div className="fixed inset-0 z-40 flex items-center justify-center bg-char/70 p-4 backdrop-blur-sm" role="dialog" aria-modal="true" aria-label="دخول الإدارة">
+      <form onSubmit={go} className="rise w-full max-w-sm rounded-3xl bg-paper p-7 shadow-2xl ring-1 ring-gold/40">
+        <span className="mb-3 flex h-12 w-12 items-center justify-center rounded-2xl bg-char text-gold"><Icon n="lock" s={24} /></span>
+        <h2 className="font-brand text-2xl font-bold text-em9">دخول الإدارة</h2>
+        <p className="mb-4 text-sm text-mute">أدخل الرمز السري للمتابعة.</p>
+        <Field label="الرمز السري" error={bad ? 'الرمز غير صحيح، حاول مرة أخرى' : ''}>
+          <input id="admin-pin" autoFocus type="password" dir="ltr" inputMode="numeric" className={inputCls + ' text-center tracking-[0.5em]'} value={pin} onChange={(e) => { setPin(e.target.value); setBad(false); }} />
+        </Field>
+        <div className="mt-5 flex gap-2">
+          <Btn type="submit" className="flex-1">دخول</Btn>
+          <Btn kind="ghost" type="button" onClick={onCancel}>إلغاء</Btn>
+        </div>
+      </form>
+    </div>
+  );
+}
+
+/* =====================================================================
+   الصفحات العامة
+   ===================================================================== */
+function PortalCard({ variant, title, sub, items, onClick }) {
+  const dark = variant === 'dark';
+  return (
+    <button onClick={onClick}
+      className={'group flex w-full flex-col gap-5 rounded-3xl p-6 text-start shadow-xl transition duration-300 hover:-translate-y-1.5 hover:shadow-2xl sm:p-8 ' +
+        (dark ? 'geo-char border border-gold/50 text-white' : 'border border-line bg-paper text-ink')}>
+      <span className={'flex h-14 w-14 items-center justify-center rounded-2xl ' + (dark ? 'bg-white/10 text-gold' : 'bg-em9 text-gold1')}>
+        <Icon n={dark ? 'user' : 'book'} s={28} />
+      </span>
+      <div>
+        <h2 className={'font-brand text-3xl font-bold ' + (dark ? 'text-gold1' : 'text-em9')}>{title}</h2>
+        <p className={'mt-1 text-sm ' + (dark ? 'text-white/75' : 'text-mute')}>{sub}</p>
+      </div>
+      <ul className={'space-y-2 text-sm font-medium ' + (dark ? 'text-white/90' : 'text-ink')}>
+        {items.map((i) => <li key={i} className="flex items-center gap-2.5"><span className="h-1.5 w-1.5 shrink-0 rounded-full bg-gold" />{i}</li>)}
+      </ul>
+      <span className={'mt-auto flex items-center gap-2 pt-2 text-sm font-bold ' + (dark ? 'text-gold1' : 'text-em9')}>
+        الدخول إلى البوابة
+        <Icon n="left" s={18} className="transition duration-300 group-hover:-translate-x-1.5" />
+      </span>
+    </button>
+  );
+}
+
+function BackBar({ onBack, title, sub }) {
+  return (
+    <div className="mb-6 flex items-start gap-3">
+      <Btn kind="ghost" onClick={onBack} className="flex shrink-0 items-center gap-1.5 !px-4"><Icon n="right" s={16} />رجوع</Btn>
+      <div className="min-w-0">
+        <h2 className="font-brand text-3xl font-bold text-em9">{title}</h2>
+        <div className="mt-1.5 h-px w-14 bg-gold" />
+        <p className="mt-2 text-sm text-mute">{sub}</p>
+      </div>
+    </div>
+  );
+}
+
+function MosqueCards({ onPick }) {
+  return (
+    <div className="grid gap-4 sm:grid-cols-2 lg:grid-cols-3">
+      {MOSQUES.map((m) => (
+        <article key={m.id} className="flex flex-col gap-3 rounded-2xl border border-line bg-paper p-5 shadow-sm transition duration-300 hover:-translate-y-1 hover:border-gold hover:shadow-lg">
+          <span className="flex h-11 w-11 items-center justify-center rounded-xl bg-em9 text-gold1"><Icon n="pin" s={22} /></span>
+          <div>
+            <h3 className="font-brand text-xl font-bold text-em9">{m.name}</h3>
+            <p className="text-sm font-bold text-goldd">{m.area}</p>
+          </div>
+          <Btn kind="ghost" className="mt-auto w-full" onClick={() => onPick(m.id)}>سجّل في هذا المسجد</Btn>
+        </article>
+      ))}
+    </div>
+  );
+}
+
+function Home({ go, openProgram, pickMosque, toast }) {
+  return (
+    <div className="rise">
+      <section className="geo relative overflow-hidden rounded-3xl px-6 pb-24 pt-12 text-center text-white sm:px-10 sm:pb-28 sm:pt-16">
+        <div className="mx-auto mb-4 flex h-16 w-16 items-center justify-center rounded-full bg-white/10 ring-1 ring-gold/50"><Sprout size={40} /></div>
+        <p className="text-sm font-bold text-gold">القرآن الكريم · اللغة العربية · الدروس التربوية</p>
+        <h1 className="mt-2 font-brand text-6xl font-bold leading-tight text-gold1 sm:text-7xl">الغراس</h1>
+        <p className="mx-auto mt-3 max-w-xl text-base text-white/80 sm:text-lg" style={{ textWrap: 'balance' }}>
+          حلقات لتعليم القرآن الكريم واللغة العربية والدروس التربوية. سجّل طالبًا أو جدّد اشتراكه أو قدّم للعمل معلمًا من مكان واحد.
+        </p>
+      </section>
+
+      <div className="relative z-10 -mt-14 grid gap-4 px-2 sm:px-8 md:grid-cols-2">
+        <PortalCard variant="light" title="بوابة الطالب وولي الأمر" sub="للتعرّف على الحلقات والتسجيل والدفع"
+          items={['تعريف الحلقات والبرامج', 'مقار المساجد الخمسة', 'تسجيل طالب جديد واختيار المسجد', 'إعادة التسجيل وتجديد الاشتراك الشهري', 'دفع الرسوم وإرسال الإيصال']} onClick={() => go('student')} />
+        <PortalCard variant="dark" title="بوابة المعلمين" sub="انضم إلى فريق التدريس في الغراس"
+          items={['التقديم للعمل كمعلم', 'اختيار الدوام الجزئي أو الكامل', 'مراجعة الطلب من الإدارة']} onClick={() => go('teacher')} />
+      </div>
+
+      <section className="mt-14" aria-labelledby="programs-h">
+        <SectionTitle title="حلقات الغراس" sub="ثلاث حلقات رسمية تناسب مستويات الطلاب المختلفة. اختر حلقة لعرض تفاصيلها والتسجيل فيها." />
+        <h3 id="programs-h" className="sr-only">الحلقات</h3>
+        <ProgramTeasers onOpen={openProgram} />
+      </section>
+
+      <section className="mt-14" aria-labelledby="mosques-h">
+        <SectionTitle title="مقار الحلقات" sub="خمسة مساجد ومراكز رسمية للدراسة. اختر الأقرب إليك وسجّل مباشرة." />
+        <h3 id="mosques-h" className="sr-only">المقار</h3>
+        <MosqueCards onPick={pickMosque} />
+      </section>
+
+      <section className="mt-14" aria-labelledby="shifts-h">
+        <SectionTitle title="أوقات الدوام" sub="الأوقات الرسمية للطلاب وللمعلمين." />
+        <h3 id="shifts-h" className="sr-only">أوقات الدوام</h3>
+        <div className="grid gap-4 md:grid-cols-2">
+          <ShiftTable title="دوام الطلاب" list={SHIFTS} />
+          <ShiftTable title="دوام المعلمين" list={TEACHER_SHIFTS} />
+        </div>
+      </section>
+
+      <div className="mt-14"><ContactBand toast={toast} /></div>
+    </div>
+  );
+}
+
+function App() {
+  const [db, setDb] = useState(loadDb);
+  const [view, setView] = useState('home'); // home | student | teacher | admin
+  const [studentTab, setStudentTab] = useState('programs');
+  const [openProg, setOpenProg] = useState(PROGRAMS[0].id);
+  const [preset, setPreset] = useState({ program: '', mosque: '', n: 0 });
+  const [renewQ, setRenewQ] = useState('');
+  const [isAdmin, setIsAdmin] = useState(false);
+  const [login, setLogin] = useState(false);
+  const [msg, setMsg] = useState('');
+  const timer = useRef(null);
+  const warned = useRef(false);
+
+  useEffect(() => {
+    const ok = saveDb(db);
+    if (!ok && !warned.current) { warned.current = true; toast('تعذّر حفظ البيانات: مساحة المتصفح ممتلئة'); }
+  }, [db]);
+  useEffect(() => { window.scrollTo({ top: 0 }); }, [view]);
+
+  const toast = (m) => {
+    setMsg(m);
+    clearTimeout(timer.current);
+    timer.current = setTimeout(() => setMsg(''), 2600);
+  };
+  const go = (v) => { if (v === 'student') setStudentTab('programs'); setView(v); };
+  const openProgram = (id) => { setOpenProg(id); setStudentTab('programs'); setView('student'); };
+  const startRegister = (id) => { setPreset((p) => ({ program: id, mosque: '', n: p.n + 1 })); setStudentTab('reg'); window.scrollTo({ top: 0, behavior: 'smooth' }); };
+  const pickMosque = (id) => { setPreset((p) => ({ program: '', mosque: id, n: p.n + 1 })); setStudentTab('reg'); setView('student'); window.scrollTo({ top: 0, behavior: 'smooth' }); };
+  const goRenew = (q) => { setRenewQ(q || ''); setStudentTab('renew'); window.scrollTo({ top: 0, behavior: 'smooth' }); };
+  const goNew = () => { setStudentTab('reg'); window.scrollTo({ top: 0, behavior: 'smooth' }); };
+  const openAdmin = () => (isAdmin ? setView('admin') : setLogin(true));
+  const logout = () => { setIsAdmin(false); setView('home'); toast('تم تسجيل الخروج'); };
+
+  return (
+    <div className="mx-auto flex min-h-screen max-w-5xl flex-col pb-24">
+      <header className="geo mb-6 mt-4 rounded-2xl px-4 py-3 shadow-md sm:px-6">
+        <div className="flex items-center justify-between gap-3">
+          <button onClick={() => setView('home')} className="flex items-center gap-3 rounded-xl text-white" aria-label="الصفحة الرئيسية">
+            <Sprout />
+            <span className="text-start">
+              <span className="block font-brand text-3xl font-bold leading-none text-gold1">الغراس</span>
+              <span className="mt-1 hidden text-xs text-white/75 sm:block">القرآن الكريم واللغة العربية والدروس التربوية</span>
+            </span>
+          </button>
+          <button onClick={openAdmin} className="flex items-center gap-2 rounded-xl border border-white/25 px-3.5 py-2 text-xs font-bold text-white/90 transition hover:bg-white/10" aria-label="دخول الإدارة">
+            <Icon n="lock" s={16} />{isAdmin ? 'لوحة الإدارة' : 'الإدارة'}
+          </button>
+        </div>
+      </header>
+
+      <main className="flex-1">
+        {view === 'home' && <Home go={go} openProgram={openProgram} pickMosque={pickMosque} toast={toast} />}
+
+        {view === 'student' && (
+          <div className="rise">
+            <BackBar onBack={() => setView('home')} title="بوابة الطالب وولي الأمر" sub="تعرّف على حلقات الغراس، سجّل طالبًا جديدًا أو جدّد اشتراكًا، ثم ادفع الرسوم" />
+            <div className="mb-5 flex flex-wrap items-center justify-between gap-2 rounded-2xl border border-gold/50 bg-paper px-4 py-3 text-sm">
+              <span className="text-mute">للتواصل مع المركز</span>
+              <span dir="ltr" className="select-all font-brand text-xl font-bold tabular-nums text-em9">{CENTER_PHONE}</span>
+            </div>
+            <Tabs value={studentTab} onChange={setStudentTab} label="أقسام بوابة الطالب"
+              tabs={[{ id: 'programs', label: 'تعريف الحلقات والبرامج' }, { id: 'mosques', label: 'مقار المساجد الخمسة' }, { id: 'reg', label: 'تسجيل طالب جديد' }, { id: 'renew', label: 'إعادة التسجيل / تجديد الاشتراك' }, { id: 'pay', label: 'دفع الرسوم' }]} />
+            <div className="mt-5">
+              <div hidden={studentTab !== 'programs'}><ProgramsPanel open={openProg} setOpen={setOpenProg} onRegister={startRegister} /></div>
+              <div hidden={studentTab !== 'mosques'}><MosqueCards onPick={pickMosque} /></div>
+              <div hidden={studentTab !== 'reg'} className="rounded-3xl border border-line bg-paper p-5 shadow-sm sm:p-8">
+                <RegisterFlow key={preset.n} presetProgram={preset.program} presetMosque={preset.mosque} db={db} setDb={setDb} toast={toast} goRenew={goRenew} />
+              </div>
+              <div hidden={studentTab !== 'renew'}>
+                <RenewFlow key={renewQ} initialQuery={renewQ} db={db} setDb={setDb} toast={toast} goNew={goNew} />
+              </div>
+              <div hidden={studentTab !== 'pay'}><PaymentInfoTab toast={toast} /></div>
+            </div>
+            <div className="mt-6"><ShiftTable title="أوقات دوام الطلاب" list={SHIFTS} /></div>
+          </div>
+        )}
+
+        {view === 'teacher' && (
+          <div className="rise">
+            <BackBar onBack={() => setView('home')} title="بوابة المعلمين" sub="التقديم للعمل كمعلم، وتصل طلباتك إلى الإدارة للمراجعة" />
+            <div className="mb-5"><ShiftTable title="أوقات دوام المعلمين" list={TEACHER_SHIFTS} /></div>
+            <div className="rounded-3xl border border-line bg-paper p-5 shadow-sm sm:p-8"><ApplyForm setDb={setDb} toast={toast} /></div>
+          </div>
+        )}
+
+        {view === 'admin' && isAdmin && <AdminPanel db={db} setDb={setDb} toast={toast} onLogout={logout} />}
+      </main>
+
+      <footer className="mt-12 space-y-1 border-t border-line pt-5 text-xs text-mute">
+        <div className="flex flex-wrap items-center justify-between gap-2">
+          <span>الغراس · القرآن الكريم واللغة العربية والدروس التربوية</span>
+          <span>للتواصل: <span dir="ltr" className="font-bold tabular-nums text-em9">{CENTER_PHONE}</span></span>
+        </div>
+        <p>{ADDRESS}</p>
+      </footer>
+
+      {login && <AdminLogin onCancel={() => setLogin(false)} onSuccess={() => { setIsAdmin(true); setLogin(false); setView('admin'); toast('أهلًا بك في لوحة الإدارة'); }} />}
+      <WhatsAppFab />
+      <Toast msg={msg} />
+    </div>
+  );
+}
+
+ReactDOM.createRoot(document.getElementById('root')).render(<App />);
+</script>
+
+</body>
+</html>
